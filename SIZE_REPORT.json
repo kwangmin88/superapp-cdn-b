@@ -1,0 +1,50 @@
+{
+  "generatedAt": "2026-12-16T05:26:54+09:00",
+  "bundleVersion": "3.24.0",
+  "packsRoot": "products/superapp-packs",
+  "stage": "products/superapp-cdn-stage",
+  "packCount": 482,
+  "questionCount": 1444664,
+  "plainStagedQuestionCount": 0,
+  "jsonTotalBytes": 13282966427,
+  "jsonTotalMB": 13283.0,
+  "gzipTotalBytes": 351354443,
+  "gzipTotalMB": 351.4,
+  "gzipRatio": 0.0828,
+  "plainStagedBytes": 0,
+  "plainStagedMB": 0.0,
+  "plainStagedPacks": [],
+  "deployTotalBytes": 351354443,
+  "deployTotalMB": 351.4,
+  "githubPagesLimitBytes": 1000000000,
+  "fitsJson": false,
+  "fitsGzip": true,
+  "headroomBytesGB": 648.6,
+  "perCategory": {
+    "02_공시의정석": {
+      "packs": 38,
+      "jsonMB": 106.9,
+      "gzipMB": 8.0
+    },
+    "03_수능논술의정석": {
+      "packs": 34,
+      "jsonMB": 114.4,
+      "gzipMB": 9.6
+    },
+    "04_CertAtlas_US": {
+      "packs": 318,
+      "jsonMB": 4079.9,
+      "gzipMB": 286.5
+    },
+    "05_ExamPass_Asia": {
+      "packs": 92,
+      "jsonMB": 481.3,
+      "gzipMB": 47.3
+    }
+  },
+  "uncompressedLimitIEC": 1073741824,
+  "part": 2,
+  "partOf": 3,
+  "site": "https://kwangmin88.github.io/superapp-cdn-b/",
+  "fits": true
+}
