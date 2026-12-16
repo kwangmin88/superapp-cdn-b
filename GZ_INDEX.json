@@ -1,46 +1,47 @@
 {
-  "generatedAt": "2026-12-16T05:26:54+09:00",
+  "generatedAt": "2026-12-17T04:57:05+09:00",
+  "bundleVersion": "3.25.0",
   "files": {
     "02_공시의정석/app1-police_pack.json": {
-      "gzBytes": 16017,
-      "rawBytes": 72718,
-      "sha256": "d97ea9ed5f8cf3db51db77367ef58cdb4f49982afa38db0917170fad0f82f7b4",
-      "sha256Gz": "8893bd2072a182924dfb313a107faf398a6eee2aa3678eb57e1f2344837c7590",
+      "gzBytes": 23786,
+      "rawBytes": 210482,
+      "sha256": "24a9b33ef0790391f2a452bf4cd7bf8404f6b97e0da6d1aaf58f61f8fad7488a",
+      "sha256Gz": "dcd9ee539368abda0337f7255347bd2f1ebb3974dc2cb3a9d97f2784c2efb665",
       "gz": "app1-police_pack.json.gz"
     },
     "02_공시의정석/app2-fire_pack.json": {
-      "gzBytes": 12776,
-      "rawBytes": 59609,
-      "sha256": "b2ad47e1b53a5a3f0fb939fa44bd78a95387b056704d5e0ec2f07b18e450c15f",
-      "sha256Gz": "69eca363c7e8117e307a5b0d6b54a9f602b281abd56b654ba587f78d7ebbdc1f",
+      "gzBytes": 19961,
+      "rawBytes": 178131,
+      "sha256": "dbd23925509c78583110bbc1d57d99d38f8a808731a0c1744f7d9d37249de247",
+      "sha256Gz": "74f8f9c85145138e65bea1f769203d8e241f507e4288bb26aeebbc2e5c388f41",
       "gz": "app2-fire_pack.json.gz"
     },
     "02_공시의정석/app4-military-civil_pack.json": {
-      "gzBytes": 12157,
-      "rawBytes": 47858,
-      "sha256": "f6019037c2cbb64c581fab5498f4f019ab56761befd6a56168a8f703f548817d",
-      "sha256Gz": "48eb671675b9d7f4dc53a5113fa1bf192f5d46d33aa5750272372c4f4b498156",
+      "gzBytes": 19532,
+      "rawBytes": 113289,
+      "sha256": "8e6ddbb433ed6c84d1bd0490de020ba3d011b9a980e88c8ec4a295d5dc1bfc86",
+      "sha256Gz": "00d11a08be8ba509c1e7400b33970961020ad9301160bcf76cb3e2427a904e57",
       "gz": "app4-military-civil_pack.json.gz"
     },
     "02_공시의정석/coastguardpass_pack.json": {
-      "gzBytes": 387534,
-      "rawBytes": 3957777,
-      "sha256": "72dcf69c2c6f31db7ba04bf6db862d1805553537d4a76e7ea893472042241628",
-      "sha256Gz": "dcb666acf77197e56421736a2434a35d685aba5723c95894f72262a9ef2f1211",
+      "gzBytes": 665236,
+      "rawBytes": 7481674,
+      "sha256": "4ca6a28a776804d299c43129ab0636436c35cd3d0e94558c2723c3f4c567e843",
+      "sha256Gz": "493f5e34cc6c96f883d97b8a955fbd011595b7d117a1e177c85f1f78d98fc687",
       "gz": "coastguardpass_pack.json.gz"
     },
     "02_공시의정석/courtpass_pack.json": {
-      "gzBytes": 373522,
-      "rawBytes": 3922873,
-      "sha256": "63e4162b84e589e3a1075531387fc11ece5b2756060ac24c4cdbe87a4780fa6a",
-      "sha256Gz": "95ab041c2d11aa8cdc92f4fde1744d4bac2456553e99a7bcd4cec77e11d80b38",
+      "gzBytes": 629843,
+      "rawBytes": 7280369,
+      "sha256": "f959a43a5b0a026f602f6a7b3e4ef544741b1f200c5ed7106647cef77fda4758",
+      "sha256Gz": "d81264b05da6083e6236d89973733cbe4ecd339abc82bb68f2775c1fea59b0ea",
       "gz": "courtpass_pack.json.gz"
     },
     "02_공시의정석/gongsi-5grade-2cha-essay-2026_pack.json": {
-      "gzBytes": 309450,
-      "rawBytes": 3759575,
-      "sha256": "261fda9964fb0f5ea97b48ba3daa97edfd61f95765aa254281d8ea248a139b0c",
-      "sha256Gz": "8c874fdbb91d0b6f7e76d0c68ea8a7227201b9d3ec508ad4504e16f7c33bf843",
+      "gzBytes": 441583,
+      "rawBytes": 7076756,
+      "sha256": "046f0ca8179bb2929172615dc52072c65c1d26c245622fc21ea5e75ae8979020",
+      "sha256Gz": "e84c1e44ba56f4326cd37594bd1c72789f7703f5ba9fcdfd429abe4946eb0184",
       "gz": "gongsi-5grade-2cha-essay-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-5grade-diplomacy-2026_pack.json": {
@@ -58,73 +59,73 @@
       "gz": "gongsi-9grade-common-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-agri-forest-2026_pack.json": {
-      "gzBytes": 224456,
-      "rawBytes": 3450263,
-      "sha256": "80fb3b22f2abce36cbc59bfca394db3be437e1c6f34d36b5e781d5d232c3d134",
-      "sha256Gz": "4d307d220c8d237001497168c8661e43de7998335342ddd719885f901eb4080c",
+      "gzBytes": 328279,
+      "rawBytes": 6999554,
+      "sha256": "8fef0c3aa788fd4eedb35ad2f0ad7670c975922a89ace0084082aa2ef0e6e190",
+      "sha256Gz": "abd4617d0dcb9ed1f55ab26a78a655caecdeb87484b039f7f9cdbe39a9df7655",
       "gz": "gongsi-agri-forest-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-audit-election-2026_pack.json": {
-      "gzBytes": 125292,
-      "rawBytes": 1801029,
-      "sha256": "80606f6c84f9cf5e119a3100b77e2e20a3a64a71a5368b5ed7d74c586dc29dbe",
-      "sha256Gz": "8f72c1198b9d3095209a7325f86024f724c73f44ce547a39e258f58588d0e1a6",
+      "gzBytes": 311168,
+      "rawBytes": 5249882,
+      "sha256": "f5684d03652987126c3aa3a29d939a0444e6fc83d7d6e011eb7aa48175619d51",
+      "sha256Gz": "961ef2f5104bb9827e5b54b8a429072d3c00bdb1703c129c94d070430eaed6dd",
       "gz": "gongsi-audit-election-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-audit-election-immig-2026_pack.json": {
-      "gzBytes": 168468,
-      "rawBytes": 2688649,
-      "sha256": "6a6b58182df8132134f9f773ccf31893525642d0b46b8d21fba27f202adbc9d8",
-      "sha256Gz": "49bcd1235724394d9395288c500da93253b5b56a7fbfebd8dc39a7bb8a078604",
+      "gzBytes": 331364,
+      "rawBytes": 6229607,
+      "sha256": "4e6c99a0e4ec749aa226fdc720d41d61c3181540f343d3674f98a2f99fd78c0f",
+      "sha256Gz": "c5e3431460037eda3d86f88cbf60ee2be10be9adc7cbbd6470fd7569860cfa30",
       "gz": "gongsi-audit-election-immig-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-bangjae-safety-2026_pack.json": {
-      "gzBytes": 170831,
-      "rawBytes": 2457185,
-      "sha256": "7100bf63ceadf03646b3d254dcbfe1c310b19f9246e207d5e9e345426751cbb0",
-      "sha256Gz": "843384247147f0b3edd50eee88a00fe3dd2e97787df60ddedddd2683c1a4853d",
+      "gzBytes": 317649,
+      "rawBytes": 5696159,
+      "sha256": "0a1b0db9e5a3715cce9329e31af1a4cf7eae8858b7367bcdd88972b380220fc0",
+      "sha256Gz": "21a92ecdc89b413eccf3d42dafae0d568b12e552fc8be8fdd7da8d8348383744",
       "gz": "gongsi-bangjae-safety-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-coastguard-driver-2026_pack.json": {
-      "gzBytes": 161958,
-      "rawBytes": 1977235,
-      "sha256": "50e1bbf4097908482ee28ca8e3b695285653f1a3c45118e5051da36a0fbc0d5e",
-      "sha256Gz": "8c90a95341c99cfe781ad5682ab22db8414ffd1ff55e272d7e4123e41f0a2f12",
+      "gzBytes": 325085,
+      "rawBytes": 4552408,
+      "sha256": "49c8ce6810fbbd51eaf89b3493595b9c976c08dcd38413e191f411739885441c",
+      "sha256Gz": "d30264c2fcd277470bb957581b8cca4276c5cfb3e66f312118141e6d3bf98eda",
       "gz": "gongsi-coastguard-driver-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-correction-labor-2026_pack.json": {
-      "gzBytes": 132131,
-      "rawBytes": 1596415,
-      "sha256": "187deeaa4d3e0851cacca76731ffc2f732b1c7cb37ce1fb81a5f32d0a02a6f40",
-      "sha256Gz": "48742acfc6b52576eb49f5b096ac6ffc0330b2d12534b57ac827bb32eedf51a8",
+      "gzBytes": 286571,
+      "rawBytes": 3904736,
+      "sha256": "1ebe8dc16e3c8032a5cf991297c2574debe5cf8ac9ea0a3265ba3d836467ef44",
+      "sha256Gz": "4910b1e3176ca3645a20dbcfe90d1fcd8f813af2dc3fd86aa53f723762ce175e",
       "gz": "gongsi-correction-labor-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-corrections-immig-2026_pack.json": {
-      "gzBytes": 136383,
-      "rawBytes": 1733541,
-      "sha256": "7661b8a7628aad0aa4accbd66f12636d37b46c8212a1065fbd2c2f4459f9c857",
-      "sha256Gz": "aafdf2f1554f60bfc144ddc5784b698a86af2a6b5a4b9ef331e3f7a98c9946e8",
+      "gzBytes": 297823,
+      "rawBytes": 4046986,
+      "sha256": "5675a3ca041f2f5fa372c1483d5f8f88e145e72c3e501b5d3916ae6cb36d9962",
+      "sha256Gz": "e3e8ce7df0d82402451e6c1aa91696e528de09b529a991cc015aab0f45ec4968",
       "gz": "gongsi-corrections-immig-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-court-prosecution-2026_pack.json": {
-      "gzBytes": 179856,
-      "rawBytes": 1532598,
-      "sha256": "94ff5bfe3f0006c2c7afee64f91fd59051e3028313331c600b64bbe0c06dfc15",
-      "sha256Gz": "d77b451122868dbf1540cb0838f5adca5bf2e2e45a0be5bf9535a665a0c02e48",
+      "gzBytes": 585792,
+      "rawBytes": 5427694,
+      "sha256": "83fb673171f10c125ce838d36cb593be6c95701d8013f2927ef8b51cc6e1d653",
+      "sha256Gz": "970e5917f1c819691ea59f4e5bd9a1f08a898553cc5f9bd99313d6a0688f7e09",
       "gz": "gongsi-court-prosecution-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-criminal-law-police-2026_pack.json": {
-      "gzBytes": 194338,
-      "rawBytes": 2516570,
-      "sha256": "d8c8034002526fa22bd80211804f081a5355e82dfc122a2cc19831572dbf63f4",
-      "sha256Gz": "4a297e87d9d7f3f614e1ae0ac4cbaf2d36195f1842de51b68240fe5a2d78aaf7",
+      "gzBytes": 375946,
+      "rawBytes": 5680441,
+      "sha256": "edb286e7083be573dda01232c7018a8265fb309eaf0887c6828eabe39309e242",
+      "sha256Gz": "accf65f9f64d9ee5eddb8a15889fa2302bb6e520fa10c0ca0dd111570012d0e9",
       "gz": "gongsi-criminal-law-police-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-diplomacy-immigration-2026_pack.json": {
-      "gzBytes": 159813,
-      "rawBytes": 1903335,
-      "sha256": "e8ff7c1022b3dcdaf7bfef0a8b625ed4fab373eeb6faf4bc8a7195ab5b6bd18b",
-      "sha256Gz": "bd0905149128ea00beda9904fb829c96a7aaaced3f511568636741019547eae5",
+      "gzBytes": 396340,
+      "rawBytes": 5098163,
+      "sha256": "f3e03805ee93ebc9985090aec0c28466fb0e60cba0a71e71db76afbe4feeb465",
+      "sha256Gz": "cdc6437a65bc3f4817e553303a433b079c1aedfb15bb7bf2c7902b21c8152010",
       "gz": "gongsi-diplomacy-immigration-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-edu-health-2026_pack.json": {
@@ -135,10 +136,10 @@
       "gz": "gongsi-edu-health-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-env-chem-land-2026_pack.json": {
-      "gzBytes": 191282,
-      "rawBytes": 2638140,
-      "sha256": "1bfd5dc7105600ab75a9d5020d34ed1b08862fed9f718e18dc6b572a2e807187",
-      "sha256Gz": "c0377bf6951f2a795b3e9ecb2383cbfb8ec013a913a8a7d1337d9ab278d6bfe7",
+      "gzBytes": 357775,
+      "rawBytes": 6009687,
+      "sha256": "187f1c408633b43f0b6ceec89520f76394463324a0a5d482f933662b71c13ff2",
+      "sha256Gz": "543da9fc7a31747578c17449e30cd264f2c78613a21c0b59e3421baa2363cf88",
       "gz": "gongsi-env-chem-land-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-gunmuwon-2026_pack.json": {
@@ -149,24 +150,24 @@
       "gz": "gongsi-gunmuwon-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-labor-welfare-97-2026_pack.json": {
-      "gzBytes": 211678,
-      "rawBytes": 2828890,
-      "sha256": "c6679215c50920103cb823e777e62238f84b57f6c7c5128dab857f134e134080",
-      "sha256Gz": "7a03ef920f0425d613eba750269783739147599baa9b67ae9fe51f18a0993e8c",
+      "gzBytes": 407054,
+      "rawBytes": 6606954,
+      "sha256": "85d1ed64090ca53bae532ed3c9671ead30263e9a12a5f16fd2caee18bf0c6bd6",
+      "sha256Gz": "265826747a62c897fdcb76aaa94121dc11b3f14d6a952054003043472f76c470",
       "gz": "gongsi-labor-welfare-97-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-localtax-customs-trade-2026_pack.json": {
-      "gzBytes": 186493,
-      "rawBytes": 2517230,
-      "sha256": "edbbd46524634417293cbc489e8ee27cd13b38026fcc430a9621dee3c35c20b9",
-      "sha256Gz": "22ed3f6839271d35f3d0d3a5d15f5a34f3a4ffff4973f5302a5733e0178732d3",
+      "gzBytes": 334749,
+      "rawBytes": 5859668,
+      "sha256": "2d685be47802db5c86a8d217d4808376a7f4b22d5a269ba624357510eb49d8af",
+      "sha256Gz": "e5f14c035fc586b5c04a050788caeab78231c2556ed2442b8c41cc0a89132684",
       "gz": "gongsi-localtax-customs-trade-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-military-officer-2026_pack.json": {
-      "gzBytes": 173138,
-      "rawBytes": 2024237,
-      "sha256": "e87ba687732e79be38340187330a136c00115d88faabff7368cf26e5583b5c12",
-      "sha256Gz": "df438902e61629f55c7fd912c6f36105e569258df3583be1025e10c407834361",
+      "gzBytes": 358466,
+      "rawBytes": 5206288,
+      "sha256": "4b68a4215e007c37fb13175f84aa47f6b72e2cde7c7f9abc95ed2d6b96a64136",
+      "sha256Gz": "6060ce1691f75c7fca65615458655e2d0928f37755ef4d94361d111b41c60184",
       "gz": "gongsi-military-officer-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-police-fire-promo-2026_pack.json": {
@@ -177,24 +178,24 @@
       "gz": "gongsi-police-fire-promo-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-postal-court-2026_pack.json": {
-      "gzBytes": 127420,
-      "rawBytes": 1573835,
-      "sha256": "81a19e0a5f3117adc093af26c783e0c60b4e5c7473b90ac4e4cf996dd19d9632",
-      "sha256Gz": "3bb6fe792eb8626265510a5c5d45d1cd2bb6436a56e531eec033ac97f0238e39",
+      "gzBytes": 248729,
+      "rawBytes": 3538207,
+      "sha256": "ac85992b8dc2b8d9ffa3f1a7d7299ac3391f23621b6d3b8d213d3f0d743e8628",
+      "sha256Gz": "50f896242647d2f1bea6fdcb7dfaa1e49c80506b4babb1bb5ecad6b0ee06b6bb",
       "gz": "gongsi-postal-court-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-public-enterprise-major-2026_pack.json": {
-      "gzBytes": 164881,
-      "rawBytes": 2480199,
-      "sha256": "fec9c68dc9f7698261a6d9cfabdbc56cdb646133e8f099ef97cc9d07575b63b3",
-      "sha256Gz": "0a17776a9b7624fbdafbe583957e519880c2bc0ab9ce142d5582ee1dc517acad",
+      "gzBytes": 270728,
+      "rawBytes": 5108111,
+      "sha256": "cf76b7a0083086e81ab2e45d84ad6f805aa4ef555f2219d62e65cd7363e0e81f",
+      "sha256Gz": "948ff6f87d28273e6ba6e8332f8b7fdc993bfb6856e8f8bbf7b669af5785b629",
       "gz": "gongsi-public-enterprise-major-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-public-health-nurse-2026_pack.json": {
-      "gzBytes": 202585,
-      "rawBytes": 2971544,
-      "sha256": "2d0d64dab30089ec49f8dc64f1d556933b178554ed46938272437e7faf10b36f",
-      "sha256Gz": "4ef1c3ef357522828fc4a48aab88108f14ba67e0a8980f6346e93f2b97803b6e",
+      "gzBytes": 321079,
+      "rawBytes": 5502920,
+      "sha256": "46733e1796edeb2b55ff07f8d8e8177e3b7ed65d01e2e2123444dade53ab3a0f",
+      "sha256Gz": "85de28295132cf5d5b9ebe8115d16ad2715d4d0ae36540e3e57f30a23a6e4244",
       "gz": "gongsi-public-health-nurse-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-region7-private-psat-2026_pack.json": {
@@ -205,10 +206,10 @@
       "gz": "gongsi-region7-private-psat-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-seed_pack.json": {
-      "gzBytes": 6040,
-      "rawBytes": 19381,
-      "sha256": "cdbf3a01c95eeeaa695b841f1edfd7b7145ace69c6c924065d0fb406892e86b5",
-      "sha256Gz": "846a24398c3d75c01e5846016dfc21902babd2a5149b120d5966819a30302a17",
+      "gzBytes": 9050,
+      "rawBytes": 35310,
+      "sha256": "3c5f49eb3ab04db877b7db2ee7ecd85ed38fde7ff53f2d4382c211276cef33dc",
+      "sha256Gz": "5060e37558ab3adce7fef07a95b0905ac9ca1672c617e10a8ce6668d771e34ad",
       "gz": "gongsi-seed_pack.json.gz"
     },
     "02_공시의정석/gongsi-tax-customs-2026_pack.json": {
@@ -219,10 +220,10 @@
       "gz": "gongsi-tax-customs-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-tax-customs-acct-2026_pack.json": {
-      "gzBytes": 155110,
-      "rawBytes": 1908545,
-      "sha256": "7d489ba1bfe66f0e897751a46be88f70a769c65d55c46f99c89f8ebd21897624",
-      "sha256Gz": "bef758543d6d6ce1eee49ad29ac957bc9a71687962d6006df35d642991c0a883",
+      "gzBytes": 288514,
+      "rawBytes": 3960112,
+      "sha256": "8241b8084a7aa658a3680fa12ca88a10a7a494a0e97d18f3b367d4a41f8df5a4",
+      "sha256Gz": "ff114bf2324a0ffdee74214bcba82bbb150b9054f0f5f9322b9347b481104862",
       "gz": "gongsi-tax-customs-acct-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-teacher-imyoung-2026_pack.json": {
@@ -240,73 +241,73 @@
       "gz": "gongsi-tech-79-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-tech-civil-2026_pack.json": {
-      "gzBytes": 132389,
-      "rawBytes": 1437583,
-      "sha256": "bbc677a20386f6bbf2af823fa756445a32dde41510d93199b303c61f8dff7a75",
-      "sha256Gz": "ad52bec766c72b7c0ee4a448fb63e574bc298149615563438c3cea946c6d3c41",
+      "gzBytes": 241099,
+      "rawBytes": 3174942,
+      "sha256": "179a2216bfd35476b320734abe6dd34a059235308e02b7d64597a19a1443b1d9",
+      "sha256Gz": "9114dd1a308ab7fee50fcf723c0a4c2b3f4cfef2ad6a38a8d408a097e887d039",
       "gz": "gongsi-tech-civil-2026_pack.json.gz"
     },
     "02_공시의정석/gongsi-urban-cadastral-2026_pack.json": {
-      "gzBytes": 299690,
-      "rawBytes": 5972876,
-      "sha256": "2318f397a9b0f01ccff768441060f8682c42f5b8eaaf344f69ba3f7ee43564f6",
-      "sha256Gz": "fa0bfa73d3a7394c591cbe9071e86d604ce1746b2e0b74793cb85a0ebdcaba09",
+      "gzBytes": 300233,
+      "rawBytes": 5976592,
+      "sha256": "d4df3ff315bfd4eecdc11418b078934400d399557c3c17a7cd9ab3ae9de5cb02",
+      "sha256Gz": "a3aa6510daed78e6fed670e852c5108b683111fac76a940bbd73502a6f611c95",
       "gz": "gongsi-urban-cadastral-2026_pack.json.gz"
     },
     "02_공시의정석/ncs-json_pack.json": {
-      "gzBytes": 292658,
-      "rawBytes": 2555959,
-      "sha256": "12e2b9cc9d50b66f7f84883e1743266a1566048910803ecf5db9591ec8e90454",
-      "sha256Gz": "39befc1f71b9c85d5ca657a79213617f9de411dc8badd4c047c139856321e794",
+      "gzBytes": 500056,
+      "rawBytes": 4472866,
+      "sha256": "cd5c602627c1c0e4358d66204bc82662ac5d3e82d98267ec078c8ece29de4d99",
+      "sha256Gz": "74abbca72b7a95bf1e992d95fb809619b24fb45f82f7ab269f5b1c2036e45149",
       "gz": "ncs-json_pack.json.gz"
     },
     "02_공시의정석/psatpass_pack.json": {
-      "gzBytes": 289931,
-      "rawBytes": 3181978,
-      "sha256": "11799ece577a73308bb9b768b39832b9b8f8b5cbbf00654a81f475fcac724d94",
-      "sha256Gz": "c6922b78b4af87c07241d4745ffcea70154f69fcbcea13765e928a76005940f5",
+      "gzBytes": 464128,
+      "rawBytes": 5308757,
+      "sha256": "21d5e636c20fc002de1c16d1aafc74d00739d02eab3fa5ecb1a3522ff1ffa2af",
+      "sha256Gz": "55251084115f77c27dd364525215c9094ba2674069970770ad7f81f31a8b2bb2",
       "gz": "psatpass_pack.json.gz"
     },
     "03_수능논술의정석/cadetpass_pack.json": {
-      "gzBytes": 389349,
-      "rawBytes": 3553221,
-      "sha256": "7ba6998a81cac2be3e1e89698c3e80af546442cfd48a4322e9253cfca1610078",
-      "sha256Gz": "fa5aaf49f8c3adcc16aab28ac42ddbf06c7f84f1a4020c4504f06b474ac850d0",
+      "gzBytes": 637079,
+      "rawBytes": 6734241,
+      "sha256": "289d5c79f08a4cd155716cd8c576098c4d1322bdff573fa651f29144707cd83c",
+      "sha256Gz": "8727439f363f99d85f520cb51cb6de8e108cef5a3c65e95b89991207cf6022b5",
       "gz": "cadetpass_pack.json.gz"
     },
     "03_수능논술의정석/goippass_pack.json": {
-      "gzBytes": 210854,
-      "rawBytes": 2446581,
-      "sha256": "c2f70b53562560a582eff11ee5dd9a73bf0930b3e0745248efe530bd0438beba",
-      "sha256Gz": "300c986158877518deae7d6e07ed81c2736bfd72e39de249deb0822befc439fe",
+      "gzBytes": 286888,
+      "rawBytes": 3506372,
+      "sha256": "10fe13c6888e6997b5eef98c257c82581a7c6380abeca6150c478dd4920ee371",
+      "sha256Gz": "353e128ce2d48da93b2785ee02160acf9202a67f26981f4f4073e8ebed7b64c3",
       "gz": "goippass_pack.json.gz"
     },
     "03_수능논술의정석/kgedpass_pack.json": {
-      "gzBytes": 246741,
-      "rawBytes": 2810555,
-      "sha256": "f52f711025c7efed0d5aedfc0c88b259e4cc2dd75421af2ca7de02e906c40a8c",
-      "sha256Gz": "6d31b33feaed6f54fed327196361c9baaefee7a38679142ba4e6d875e74abf1b",
+      "gzBytes": 453641,
+      "rawBytes": 5116398,
+      "sha256": "5c0af670f0cda932bec2e088ca26499a74016303489ff53a736c0d2ff52bd87e",
+      "sha256Gz": "0d2a2ed943487e963b7429c7bb8ff17dd2671e975f07a1790caf3d5e1771c051",
       "gz": "kgedpass_pack.json.gz"
     },
     "03_수능논술의정석/leetpass_pack.json": {
-      "gzBytes": 382077,
-      "rawBytes": 3761478,
-      "sha256": "f9eff555dba4432935da16915912355581c1963e767a95254110a35c57d39593",
-      "sha256Gz": "ad71320e70a5ce64724a09607a1c211d0ac9060c7559fccbb496432d4d28ed44",
+      "gzBytes": 691573,
+      "rawBytes": 7183833,
+      "sha256": "fdf017f18fcf53aa5c68e2bbe30d6095e212d54b2c4df7823c4f5c695a34664d",
+      "sha256Gz": "725fd1d11e62a2a58c4461a80189158a8d3542d796998709e769818146428d92",
       "gz": "leetpass_pack.json.gz"
     },
     "03_수능논술의정석/suneung-2028-integrated-2026_pack.json": {
-      "gzBytes": 123851,
-      "rawBytes": 1771940,
-      "sha256": "7ca1ba767352eac7e17a6bab689fd674d50250fa9c2fc711d65b37eb6a94758d",
-      "sha256Gz": "ef4eca174e04defd8916f67d41d51c923f16ca02a81c287a851feda0577cec1f",
+      "gzBytes": 225740,
+      "rawBytes": 4161662,
+      "sha256": "912074541c990f54a26ad6727d7ea90b4df0f8249ef5fad3f3a26e2f8dbb9742",
+      "sha256Gz": "002b46dc3289e6a5f06598f08cdd70783959db4ac1da5094888086b64fd2a8a6",
       "gz": "suneung-2028-integrated-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-art-pe-music-2026_pack.json": {
-      "gzBytes": 199415,
-      "rawBytes": 2791087,
-      "sha256": "78fef8037bc671218e659dcd90dc88fa37f68b3e6f3eba66cc3f14e4c826ebe4",
-      "sha256Gz": "6f9bdfae8d550d5cf4ba97d81dfa62a91cf3c16b30a0d529b9246444e5fdd99a",
+      "gzBytes": 356443,
+      "rawBytes": 5240977,
+      "sha256": "bfc3bb67d22e8bfd65768176c6ccc3701b7ac91aac04875bfb5c1119dc2b31a3",
+      "sha256Gz": "2bcfd5d56fc8b20cf8f659153c1a77dc94ff2473f4f5ad044165d3dd62ee2d8e",
       "gz": "suneung-art-pe-music-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-english-1grade-killer-2026_pack.json": {
@@ -317,17 +318,17 @@
       "gz": "suneung-english-1grade-killer-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-english-essay-2026_pack.json": {
-      "gzBytes": 231433,
-      "rawBytes": 2012083,
-      "sha256": "7f020f6cb87497b044750702299d21b6d839385f3977b8fce4e803b01dcad5b6",
-      "sha256Gz": "7ad047d77985b2eb0741663d6bbac753482ac44db34f67cf95e7382aec18751d",
+      "gzBytes": 395440,
+      "rawBytes": 4596773,
+      "sha256": "0aee56593920b1a07267646728fdadc855b8aa10a753f80e83b94853def7b773",
+      "sha256Gz": "61f3c734b1e635862c0b62605e78232db9488adcf06863cd24eda9939df92320",
       "gz": "suneung-english-essay-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-english-grammar-syntax-2026_pack.json": {
-      "gzBytes": 245050,
-      "rawBytes": 3315806,
-      "sha256": "835b20f2cccc498fa161e6da92c897a56cac23d5ce9ab357ca2cbd1fe488493c",
-      "sha256Gz": "e420d169b603bfa4639b328bccc051d089905e9276b9261455d2215a7eae4bc4",
+      "gzBytes": 245851,
+      "rawBytes": 3319107,
+      "sha256": "55068762981ed212b6abf07b3ad5b0c24ed6689162bae2e8a502f5703290b3b8",
+      "sha256Gz": "4024ab1ae68bffc4bc361cd07e5a29f7aec064bcbc6384f7321400ed797e4fd4",
       "gz": "suneung-english-grammar-syntax-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-final-mock-2026_pack.json": {
@@ -338,17 +339,17 @@
       "gz": "suneung-final-mock-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-high-difficulty-2026_pack.json": {
-      "gzBytes": 154598,
-      "rawBytes": 1751320,
-      "sha256": "389851f5ccd4b1d78003d175f070537864743298790e20bea0be4f882e8b324a",
-      "sha256Gz": "268f88a4b006ddd4e7708c7441c1de581ffbcf5b81ed092ee8a99da4e1c022ab",
+      "gzBytes": 263989,
+      "rawBytes": 4077137,
+      "sha256": "42fa0adb137207d8eb9382f1070a3a691d057500d0c925ebb037dcb6551ce3b4",
+      "sha256Gz": "e134d9572a181b19a162703ead816bd72ee80639c43667cd9cf2876c8d26f41a",
       "gz": "suneung-high-difficulty-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-history-essay-2026_pack.json": {
-      "gzBytes": 224197,
-      "rawBytes": 3308486,
-      "sha256": "f7f8cf71c41b4286c170b1d97391fbe6248accabe54d5f1338219cf496433977",
-      "sha256Gz": "0a44693ace1e0259c05fe621c1ecce428b70ef231446151e1b3d40e34bac0dad",
+      "gzBytes": 443088,
+      "rawBytes": 6740686,
+      "sha256": "e8fb1c15ad36d865d40ef016ede049afb87c7dbd1b955692af20357d622b7c6d",
+      "sha256Gz": "9551f729ee125b7437b80ef392a105bab87c4cf2652d9f95cef894587537dacb",
       "gz": "suneung-history-essay-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-history-geo-1grade-2026_pack.json": {
@@ -359,17 +360,17 @@
       "gz": "suneung-history-geo-1grade-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-humanities-science-essay-2026_pack.json": {
-      "gzBytes": 167110,
-      "rawBytes": 1928092,
-      "sha256": "7f4cab496af72eb85703fe69c8c36847257105fe52d8b454379a046ad2689a17",
-      "sha256Gz": "67597b87f95e08a5ff281ca123d0897463c6dea6f4c891b3d9bb758397bbccf5",
+      "gzBytes": 349109,
+      "rawBytes": 4118048,
+      "sha256": "07be910c379cbce69b98440947f3034488fedd49440679ea2671d5394687c62a",
+      "sha256Gz": "f41663d0054a9e15699469535a7c5b5d495be6399b5145f208d34b8964b49f1c",
       "gz": "suneung-humanities-science-essay-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-interview-aptitude-2026_pack.json": {
-      "gzBytes": 237032,
-      "rawBytes": 3467378,
-      "sha256": "18c065a8f47f5507b4f0fec529523af3847675f3d23381d49f7e494a0a7f7c37",
-      "sha256Gz": "4022a63ec6b15f74c22b0d6b396d1d270cccf8da375b3f74aefd22c817111fe4",
+      "gzBytes": 412302,
+      "rawBytes": 6773373,
+      "sha256": "67debc0068ef11e70d768db1031cdfe8fb2d69841d9a25a5de837d2bf2f0d3c3",
+      "sha256Gz": "1f92b6b37b0d440fee943b494bf6fef06372cd3aae84c489eca41d3756ea30db",
       "gz": "suneung-interview-aptitude-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-killer-reading-2026_pack.json": {
@@ -380,10 +381,10 @@
       "gz": "suneung-killer-reading-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-korean-1grade-killer-2026_pack.json": {
-      "gzBytes": 350715,
-      "rawBytes": 3849052,
-      "sha256": "858f9e9c435b19961d7a0ae3d01d672c3b211febd794f75e62c76aceae5e2631",
-      "sha256Gz": "017b87305fd28cfa53e45c5a7fbc73318fa9a5e6e09abe429364cec4205fa182",
+      "gzBytes": 701989,
+      "rawBytes": 7208156,
+      "sha256": "123a3b2ea9cae6f3f4d773a830f45eb025536a015b3cbdd96c86063444fac0b6",
+      "sha256Gz": "0cc941428f3eeb470b0f9c0fd362c46640b0b521a1f930e6c9c66f6407f36f54",
       "gz": "suneung-korean-1grade-killer-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-korean-2026_pack.json": {
@@ -408,17 +409,17 @@
       "gz": "suneung-math-killer-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-med-mmi-interview-2026_pack.json": {
-      "gzBytes": 154172,
-      "rawBytes": 2721013,
-      "sha256": "11c8c2469c43fd55734c372e6e249193a6f3701064318df0658c3845f66113db",
-      "sha256Gz": "0d04d7f21743266d79e99dd290cb7d609ccfed430e2b8c0b0c0ed4f11536e9ed",
+      "gzBytes": 315493,
+      "rawBytes": 5232376,
+      "sha256": "8cd7d744dfe0710f13e2b0a028eef2f3590ac4c388cbbd27b08144389f6d02ca",
+      "sha256Gz": "52cbabec1461b49a807ac254f0053aec3047b23bf89cd42312aaf0a153a05277",
       "gz": "suneung-med-mmi-interview-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-nonsul-deep-2026_pack.json": {
-      "gzBytes": 137295,
-      "rawBytes": 1518600,
-      "sha256": "0aaf1de853ae4ceeb141d7bd78deaf913b1050ca59956313389cdd1256824a9e",
-      "sha256Gz": "8591af5b27e4859be8d9cc1a605290a7392deeb72f2ecde18625157158fd5202",
+      "gzBytes": 257100,
+      "rawBytes": 3371008,
+      "sha256": "53c40c0b0d661efe695a0c0e3b0a9bc35f59b32de3f2fc7040740b29c3da4a2b",
+      "sha256Gz": "85b297fdf189615abdbb6fa24b0e019a909cfc62cc4c992b57605037d2c2cc4a",
       "gz": "suneung-nonsul-deep-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-sci1-soc1-2026_pack.json": {
@@ -429,31 +430,31 @@
       "gz": "suneung-sci1-soc1-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-sci2-lang-2026_pack.json": {
-      "gzBytes": 129399,
-      "rawBytes": 1478731,
-      "sha256": "081875f1bfa10409bd72a673e042601594ded7fbd0bf8b115349aa659a50f5ec",
-      "sha256Gz": "bbb2c0b567b29b2ef97ffe13a3d8e5bc408d506a9a8136375954ce627d4019a5",
+      "gzBytes": 261496,
+      "rawBytes": 3273718,
+      "sha256": "5a9a23eb63bc5c2a60590c2eeae2396f5bc7a6d26da53ea9be9ed7c2258fca56",
+      "sha256Gz": "4dbd016b92c72ddd10215189892d4907c75e811bfa74e6a7d31abe421bcfa351",
       "gz": "suneung-sci2-lang-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-sci2-soc2-2026_pack.json": {
-      "gzBytes": 149372,
-      "rawBytes": 2122601,
-      "sha256": "3bb646171f8ecdf26a50f5136c61f08a0e4e1a7096bd545ae70571e7d154b060",
-      "sha256Gz": "86d4075551c5106e1aabf10958999e5f962f3f7a8d940640af3a55f65867c4d1",
+      "gzBytes": 307512,
+      "rawBytes": 4404831,
+      "sha256": "3a67aec8cd6aae6037643960bb4e56175a1fd7f2d08abed00a36537ecd8e48c5",
+      "sha256Gz": "d97eebbd5ec2923b9f019b558a23efa6a34d81ec62cb4cacd17823de07d00753",
       "gz": "suneung-sci2-soc2-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-sci2-stem-deep-2026_pack.json": {
-      "gzBytes": 266691,
-      "rawBytes": 2501296,
-      "sha256": "3ef419701960d9f61a8943dde974bb74f88b9bee50b01be22aef5915418c976a",
-      "sha256Gz": "1af3f2346a4942fdc27a22c6188574677972436e92c5a422f8c0cbcb76dc97f9",
+      "gzBytes": 551725,
+      "rawBytes": 5611662,
+      "sha256": "7862679693db9325af23d0535a0a0ed00e4d588e9fdd981cf23d7dca9926b790",
+      "sha256Gz": "0590fa9e39553814ec0638573c82a6e138ee01351b0f0aae07bf508bd8f2aeaa",
       "gz": "suneung-sci2-stem-deep-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-science-inquiry-2026_pack.json": {
-      "gzBytes": 106175,
-      "rawBytes": 1409666,
-      "sha256": "56bf6d6504b12164f109093f7206c6658235c341cf4766830402e73810244dc1",
-      "sha256Gz": "6b51f6fcecf363b54520dcce27c6e33841f04be013b4c7b2adaee70bdd83bdc5",
+      "gzBytes": 247260,
+      "rawBytes": 3321669,
+      "sha256": "ce7793f097689fb0a55bd9f374ba790190be1c17a17539e22641c460684d0ece",
+      "sha256Gz": "bebda1a4c854a1da00838f81379e7e9304d67afcaa2436b6558c3cf8c13d0e4e",
       "gz": "suneung-science-inquiry-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-second-lang-hanja-2026_pack.json": {
@@ -464,38 +465,38 @@
       "gz": "suneung-second-lang-hanja-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-seed_pack.json": {
-      "gzBytes": 6625,
-      "rawBytes": 19137,
-      "sha256": "b4163e1a4b4981a9270cd783d6b2a811e1e283ec7a4c4d90f9ae2ab0a17d7f88",
-      "sha256Gz": "daed8bbcc2027ed286a292d100b1749c79341c6d460d8e3ddab8b512a9f7c91a",
+      "gzBytes": 11281,
+      "rawBytes": 37896,
+      "sha256": "995eeb0ae2ab1914df81662fdb534b5806db29fa6751fbc89853478a5b7fb4e3",
+      "sha256Gz": "4751bfb4ad60a78a1156bed38d0aa3826866790b41b9991ea812c81a7ee83cb9",
       "gz": "suneung-seed_pack.json.gz"
     },
     "03_수능논술의정석/suneung-soc-lang-2026_pack.json": {
-      "gzBytes": 254386,
-      "rawBytes": 2833205,
-      "sha256": "9654a33543b9fd253b21a17bbd98501a83f707a13d8f50ca7ed91e0baace06f2",
-      "sha256Gz": "838bd77eef843a07747678fdcc92e9817c3c394b410b241f360c77acd0158c65",
+      "gzBytes": 501087,
+      "rawBytes": 6591496,
+      "sha256": "a28204b788e34152534011dc7f547ecfc9c396770d381b1c512da84506b23984",
+      "sha256Gz": "ebff93fdb8b150b8e3eca1011def4a02c3c89fc45de5894807a6590d3607d02e",
       "gz": "suneung-soc-lang-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-soc2-essay-2026_pack.json": {
-      "gzBytes": 159289,
-      "rawBytes": 2562410,
-      "sha256": "cbfa694bcdbbc1638ea83bc63af5cba824bcc5f1bfe166195b40f2b7f76282c0",
-      "sha256Gz": "30c6bbff8108197df1a7bf00c14c397b7ba441051f2a66378f57ca42644d3583",
+      "gzBytes": 321581,
+      "rawBytes": 5307004,
+      "sha256": "a0745b734d2ee61fb17cb41c8416e0972715b4994c981d824416dc992e9839d3",
+      "sha256Gz": "7f7e95f40ddb80041b5f4ed2c757496616b3e51dfe25c7ceda30e0ad8d792f0b",
       "gz": "suneung-soc2-essay-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-social-inquiry-2026_pack.json": {
-      "gzBytes": 200906,
-      "rawBytes": 2864220,
-      "sha256": "1b6dbcab0ee0926b33a33134a283e8080cb983d75155c8dcd47c7524991b9c00",
-      "sha256Gz": "1fceddad329ce804313c090ed100c645213624975406ea5706d168c9dc74f65b",
+      "gzBytes": 462176,
+      "rawBytes": 7532856,
+      "sha256": "777e3e94ae866010bab7750a5abc20f03ec4beae35be94ebe4b308dd7504b4bb",
+      "sha256Gz": "7e0b22f59705141cb78b0c91bce0887d2c7f40d846ea8d9d3781889e82ff1f1f",
       "gz": "suneung-social-inquiry-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-univ-essay-mmi-2026_pack.json": {
-      "gzBytes": 331379,
-      "rawBytes": 3241009,
-      "sha256": "3ca764927d66ecd8e809d23e29c392834426611afdd3f2d1a4c8ebff1e96b4af",
-      "sha256Gz": "ada5978cfe2048a4a6c20ed1ce8d8e6ece252643b573fdfdf016aba8f6205658",
+      "gzBytes": 549964,
+      "rawBytes": 5424604,
+      "sha256": "df4d9bb98a44c362a40ea4b53598da7ab0033608b47e27906b50975a431d9162",
+      "sha256Gz": "9145fe6f19822974ab6f1a100f987cf7d6f03e6ae7e1fdbc941f80877ab942c7",
       "gz": "suneung-univ-essay-mmi-2026_pack.json.gz"
     },
     "03_수능논술의정석/suneung-vocational-inquiry-2026_pack.json": {
@@ -666,6 +667,13 @@
       "sha256Gz": "33bd7520defbb10bc86467f04810f07bade4432f3ebafbd88741ea7038e71fc1",
       "gz": "satactpass_pack.json.gz"
     },
+    "04_CertAtlas_US/us-aace-cep-pro_pack.json": {
+      "gzBytes": 1525601,
+      "rawBytes": 19363181,
+      "sha256": "80f5a80329d7faf0c041fe718939fd3db8e6af7a3828ea691e5ef86163d0584a",
+      "sha256Gz": "c731f1f1c3264737e2819cadb9cf60229bfacebf1ac1d48f16bfebb0eeb6ee82",
+      "gz": "us-aace-cep-pro_pack.json.gz"
+    },
     "04_CertAtlas_US/us-aacn-acnpc-ag-pro_pack.json": {
       "gzBytes": 1119275,
       "rawBytes": 16584454,
@@ -722,6 +730,13 @@
       "sha256Gz": "9f6472dfc1e6db5293ccf45bc83867b5a32114ca0e6350d9620f13d86aee36f0",
       "gz": "us-aapcc-cspi-pro_pack.json.gz"
     },
+    "04_CertAtlas_US/us-aba-basic-advanced-anesthesiology-2026_pack.json": {
+      "gzBytes": 533997,
+      "rawBytes": 7157273,
+      "sha256": "ff10312c1639fd03a7b7d0fbbc15a9f2d15d68093b003bfb803e1b538802b478",
+      "sha256Gz": "1b5a3914ad13a319766fd9e132e48185993d249df006ac6af8d794e7feb0ce72",
+      "gz": "us-aba-basic-advanced-anesthesiology-2026_pack.json.gz"
+    },
     "04_CertAtlas_US/us-aba-therapy-pro_pack.json": {
       "gzBytes": 425150,
       "rawBytes": 6553760,
@@ -756,6 +771,20 @@
       "sha256": "cb2c3adebf4c8638b6f7b23c938a754e818ec9fb012adb49d28e053b992b54d4",
       "sha256Gz": "9db7bc5a1e3243b32c7fd20335b7ff6ea531a51c379389bd162284737a0a05ca",
       "gz": "us-abcp-ccp-clinical-perfusionist-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-abem-emergency-medicine-2026_pack.json": {
+      "gzBytes": 535695,
+      "rawBytes": 8295720,
+      "sha256": "dfc63f22b9224f62a499309a9418f540ed36aea80ca4a24a0bf8d2fbf6f16875",
+      "sha256Gz": "80881777866d6e48bef0b347d02e5e87a2c648514784ddb1e1f086719ef90edc",
+      "gz": "us-abem-emergency-medicine-2026_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-abfm-abim-board-2026_pack.json": {
+      "gzBytes": 672160,
+      "rawBytes": 8677305,
+      "sha256": "b37b56f8a16e63f8fa62885e799bac8b90718c6c238e473fa86c1d3b75cef325",
+      "sha256Gz": "130b76d18bdd0333884efeefef4edde174a6c7e18d7552b6142149106a316dea",
+      "gz": "us-abfm-abim-board-2026_pack.json.gz"
     },
     "04_CertAtlas_US/us-abgc-cgc-pro_pack.json": {
       "gzBytes": 1049759,
@@ -792,12 +821,33 @@
       "sha256Gz": "2ece222d5bbe7739ec3b8be17c716ac43600d7281de9710efbb99f00ddd640c6",
       "gz": "us-abnn-cnrn-pro_pack.json.gz"
     },
+    "04_CertAtlas_US/us-abo-ortho-written-2026_pack.json": {
+      "gzBytes": 582688,
+      "rawBytes": 9560390,
+      "sha256": "d0a5167b5bf64f46b66a9371ccc03caa235e0a07afe08dabd758a4555e7820c9",
+      "sha256Gz": "629ae2bc0d25d88ed28c9f6fb1b3ae2e637e2fde71cace25ad3c91aeb21f448d",
+      "gz": "us-abo-ortho-written-2026_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-abo-wqe-ophthalmology-2026_pack.json": {
+      "gzBytes": 485055,
+      "rawBytes": 6376510,
+      "sha256": "84b6e93df10581832f13f0aa732c898edbc9993eef79b2f2ba1a37a017eb8e6b",
+      "sha256Gz": "ba7319a06641d53850fd88cf76e6f6a61358ae00ea2f9303c6eae44d01e4ab79",
+      "gz": "us-abo-wqe-ophthalmology-2026_pack.json.gz"
+    },
     "04_CertAtlas_US/us-abohn-cohn-pro_pack.json": {
       "gzBytes": 1159477,
       "rawBytes": 18110220,
       "sha256": "4a349b06fa63f417fd1898707691dc3128f074ac32d887b061029683c1ef0720",
       "sha256Gz": "9393279cfc7954501cb7829677c5b46ea7614fe49aeefcc413e4e88b87abb24c",
       "gz": "us-abohn-cohn-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-abohns-written-2026_pack.json": {
+      "gzBytes": 693494,
+      "rawBytes": 10557514,
+      "sha256": "45adfb5b3d7b6d87c52d28c73990051c5da142b3dd50ecd5232aa344018e5889",
+      "sha256Gz": "cbf07ce2870d1540a1698db4cac87ba5edd34828208ebf7ab3d8b16cce95c5a7",
+      "gz": "us-abohns-written-2026_pack.json.gz"
     },
     "04_CertAtlas_US/us-abom-obesity-pro_pack.json": {
       "gzBytes": 1282499,
@@ -806,12 +856,26 @@
       "sha256Gz": "7d48fee862fdf4298ab6c7d13932e5caa57cb6f5c92e4b7c55de12165a0b38f2",
       "gz": "us-abom-obesity-pro_pack.json.gz"
     },
+    "04_CertAtlas_US/us-abos-part1-orthopaedics-2026_pack.json": {
+      "gzBytes": 494834,
+      "rawBytes": 6880182,
+      "sha256": "7487f2d8ede5eb35078c02ac7b69bcf87d5005eb1af1c7f4ff86b44687f3c573",
+      "sha256Gz": "e8daf06e6d26b675d0eea21ca59cd9101f14b089704953baeee2fc9c9cfbdbe5",
+      "gz": "us-abos-part1-orthopaedics-2026_pack.json.gz"
+    },
     "04_CertAtlas_US/us-abpanccpanpro_pack.json": {
       "gzBytes": 1088989,
       "rawBytes": 18564280,
       "sha256": "5af7aa19a6a08230c62a2c375847c009a1a9f4b39408c8ba2577953ba060ea14",
       "sha256Gz": "f7d0e19225e7902f053f6c6b78f4f340235d655c5e358d8069596a817f01f873",
       "gz": "us-abpanccpanpro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-abpmr-part1-pmr-2026_pack.json": {
+      "gzBytes": 546398,
+      "rawBytes": 7163977,
+      "sha256": "628ff53c1dd6cda98979f0b8fd25b6c479c202905b49f9f151f211b5f4d86974",
+      "sha256Gz": "ad81242ad611aa8d08ff70ea12c9251b36f7cc546bbf64fe0690e98e4d8d70e6",
+      "gz": "us-abpmr-part1-pmr-2026_pack.json.gz"
     },
     "04_CertAtlas_US/us-abret-cnim-pro_pack.json": {
       "gzBytes": 1192874,
@@ -841,6 +905,13 @@
       "sha256Gz": "5d18f53e879a18ab11cd3ce7183bcfed33828b058d363798084d9797dc012eea",
       "gz": "us-abtc-cctc-pro_pack.json.gz"
     },
+    "04_CertAtlas_US/us-abu-qualifying-2026_pack.json": {
+      "gzBytes": 739833,
+      "rawBytes": 11830306,
+      "sha256": "b00e1f73540bec4b85848fb55ead3cfb1e1d150519bda8a20039643406278b01",
+      "sha256Gz": "a007a374ba058d01a1ecfa5b1e4afa639e2cee6f1a135567757d6da8452aa6e5",
+      "gz": "us-abu-qualifying-2026_pack.json.gz"
+    },
     "04_CertAtlas_US/us-aca-ca-archivist-pro_pack.json": {
       "gzBytes": 1125837,
       "rawBytes": 15829928,
@@ -868,6 +939,27 @@
       "sha256": "79a2e8e8e4b0cb682f75365c6bde4988b0f4cd60abf8308d37acc3d366843d60",
       "sha256Gz": "5481366e79214dc377056df612d57a29d15449cb0e7672c2faa81166faf873d0",
       "gz": "us-acpe-cacp-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-aee-cmvp-pro_pack.json": {
+      "gzBytes": 1341883,
+      "rawBytes": 17516005,
+      "sha256": "b75838387aa8b01c06609a2f2692345d0a67366202d9f38531266944d035fb53",
+      "sha256Gz": "555ef00a32388ad2aadd08ad951e7ac800fe3d72ac3ea629adf6eb333db5f3e6",
+      "gz": "us-aee-cmvp-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-aee-cwep-pro_pack.json": {
+      "gzBytes": 1483252,
+      "rawBytes": 18997243,
+      "sha256": "7bdd27f0e6ccec161ff8282d9d8d7c458bc7953a6b2888c6daa6c27fca90871f",
+      "sha256Gz": "ba46660f2c747cc99ce91cd3c4b8f30c70dc36fba341dba0632b5d063e47f5ed",
+      "gz": "us-aee-cwep-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-afe-cpe-pro_pack.json": {
+      "gzBytes": 1364267,
+      "rawBytes": 19070988,
+      "sha256": "8df8ea081bb1e57b5bcbec71cc6294d73f48cac03096abcb07acd2f3927c8662",
+      "sha256Gz": "411f5cf7ec3e90f395a94c7372ea49ec28d47c5bf384b95713530a64c6912df3",
+      "gz": "us-afe-cpe-pro_pack.json.gz"
     },
     "04_CertAtlas_US/us-aga-cgfm-pro_pack.json": {
       "gzBytes": 983056,
@@ -1015,6 +1107,20 @@
       "sha256": "987b066fda2f6ff9bdbaac9d3557f172d9f12e2b7a0e7118398e5b4ffd6f32f1",
       "sha256Gz": "84bdbd8e35e82ecc1c35727ccb1f4627e674ca0319046525b8da8635d5302f31",
       "gz": "us-aphon-cphon-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-apwa-cpfp-pro_pack.json": {
+      "gzBytes": 1241632,
+      "rawBytes": 14977655,
+      "sha256": "3ec634bd3b749932f0d8fdfc41d37e299d89105740beb54a14a8cee01f6a5b26",
+      "sha256Gz": "0236735a9b06806482bb5bd6fff7fbaa6565c5942dedde4a98ce2298b735c26b",
+      "gz": "us-apwa-cpfp-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-aquatic-safety-lifeguard-cpo-afo-2026_pack.json": {
+      "gzBytes": 421888,
+      "rawBytes": 7999836,
+      "sha256": "3680c960782722d2379b834a4b84a066ce50132bdf270e6ad9d5b743ea6287a7",
+      "sha256Gz": "2757c842bcbc1d365b2d6347fcaf65cde2d4f70e199b42c7b78f0c80c925fcf2",
+      "gz": "us-aquatic-safety-lifeguard-cpo-afo-2026_pack.json.gz"
     },
     "04_CertAtlas_US/us-arch-interior-pro_pack.json": {
       "gzBytes": 395631,
@@ -1219,12 +1325,75 @@
       "sha256Gz": "8cef0990b5ab2deecf480e512a5ab326b5c2a257d23a4d83fa83eaf31aa841e1",
       "gz": "us-asfpm-cfm-floodplain-manager-pro_pack.json.gz"
     },
+    "04_CertAtlas_US/us-ashrae-bcxp-pro_pack.json": {
+      "gzBytes": 1444352,
+      "rawBytes": 17781448,
+      "sha256": "b3eb4d17a44476edf3aeea0ef64c66e36a177024f592223db458be73e4395c49",
+      "sha256Gz": "fac81aae0c9b02e738385d45cada23ee48efc56976078c11c07b7b89f4346674",
+      "gz": "us-ashrae-bcxp-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-ashrae-beap-pro_pack.json": {
+      "gzBytes": 1310701,
+      "rawBytes": 16277314,
+      "sha256": "efa773acd3ddfd9a2f2b3aa33f099f44166ddfeacd1633e3771f69edfd0ce130",
+      "sha256Gz": "90af21de2accb6794157f27ad85609dd22063b04c582d97ecb94de72bf150e8f",
+      "gz": "us-ashrae-beap-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-ashrae-bemp-pro_pack.json": {
+      "gzBytes": 1308145,
+      "rawBytes": 16837132,
+      "sha256": "2921360ad3866f2fe0f5f1063d15ab790d489c56345f9fa6fb020cadc2344c09",
+      "sha256Gz": "eb613153df185f5f85874d1a8f55ec3b93622d7ebaab6f2bb4d9ec5bf4def892",
+      "gz": "us-ashrae-bemp-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-ashrae-hbdp-pro_pack.json": {
+      "gzBytes": 1639804,
+      "rawBytes": 19567995,
+      "sha256": "05b2c3ae64f3069974ed1c4c944b603905351a13d7c5265d00e1def2e1a0fef2",
+      "sha256Gz": "f3ad221757512bd221ace5696958a0e540649b69dc1a6d491933502a17bfa05c",
+      "gz": "us-ashrae-hbdp-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-ashrae-hfdp-pro_pack.json": {
+      "gzBytes": 1324444,
+      "rawBytes": 17128603,
+      "sha256": "6f655624c00efcd4cb61b011c23c45ed5dda330d8595d89da3cc582eb7b67e42",
+      "sha256Gz": "96162b6a692d88443751e0adc22a41f6b8775bd4ece2985365d1a7fdeed3989d",
+      "gz": "us-ashrae-hfdp-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-ashrae-opmp-pro_pack.json": {
+      "gzBytes": 1335241,
+      "rawBytes": 16506181,
+      "sha256": "a6d82b24c1bf426fd0c3cd4fb5c04dee12ffdc9b2139f442f2155db979d2af72",
+      "sha256Gz": "626f15ca3f544fad4f795dad78d19bd2575de18908538e7f564b295d2444bd94",
+      "gz": "us-ashrae-opmp-pro_pack.json.gz"
+    },
     "04_CertAtlas_US/us-ashrm-cphrm-pro_pack.json": {
       "gzBytes": 1087938,
       "rawBytes": 15524325,
       "sha256": "34fad854960b35d30544b60fa60a9b1f767247d74a647be7bb35c5f567787f34",
       "sha256Gz": "5eca01ec78645fd3343699efcf40f7b365646ca9d98a81620da902f826855056",
       "gz": "us-ashrm-cphrm-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-asis-app-pro_pack.json": {
+      "gzBytes": 1795229,
+      "rawBytes": 23756517,
+      "sha256": "9ed57435b780f5507c1089f3a5f621512a0923720cffdaa16896a38a026832d8",
+      "sha256Gz": "53c912c827455cbf6e5316b99d63f4406d893340173d3cb785802328f8d846a4",
+      "gz": "us-asis-app-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-asis-pci-pro_pack.json": {
+      "gzBytes": 1539937,
+      "rawBytes": 19785131,
+      "sha256": "3d5429deeb930a2e63327a40ca501f3d08e7f6df9bfa5a94e813313a231fe311",
+      "sha256Gz": "ebc6bd79338e640f79d118376f87dd1ec0db81ff4e79fbec8e4c7cb8966e6059",
+      "gz": "us-asis-pci-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-asis-psp-pro_pack.json": {
+      "gzBytes": 1697495,
+      "rawBytes": 24280761,
+      "sha256": "de23762861c1a5c6ccf8ca7b19ef8e909c39ce2928e356125aa2bb26c4f2e20f",
+      "sha256Gz": "ca625e92e7eccbb2a6424cc2f4b844edbf0adae3dabbaeeae4940e076b0ce4a2",
+      "gz": "us-asis-psp-pro_pack.json.gz"
     },
     "04_CertAtlas_US/us-asmbs-cbn-pro_pack.json": {
       "gzBytes": 1056721,
@@ -1254,6 +1423,27 @@
       "sha256Gz": "7deb8e87f6e193891a03a23f946b072711fc110f34c9819d1eb4574aea11189f",
       "gz": "us-asq-cmq-cqa-cre-csqp-2026_pack.json.gz"
     },
+    "04_CertAtlas_US/us-asq-cqpa-pro_pack.json": {
+      "gzBytes": 1550889,
+      "rawBytes": 19777017,
+      "sha256": "6b4948553dfd1405fd43f25cd07b2fd8101d9b573b20344a46792548b206c2e3",
+      "sha256Gz": "ceb210b3a1cbc678957bcd15a98ac1a4f3c1b3acca9e3deb5eecedd61ae4b6a0",
+      "gz": "us-asq-cqpa-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-asq-cqt-pro_pack.json": {
+      "gzBytes": 1352789,
+      "rawBytes": 17870434,
+      "sha256": "321d91ed8a624a529e25d58d3f03a2fb7940c83768604a254490c6f8839ebcab",
+      "sha256Gz": "18a5d96684df601b461f66037d718b8fa00f62d3a80e531806554aec345fa816",
+      "gz": "us-asq-cqt-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-asq-cssgb-pro_pack.json": {
+      "gzBytes": 1163335,
+      "rawBytes": 17965279,
+      "sha256": "24a79d675598c383bf9a9fd01030ae0cd9acb231389b3b5d079afcc1194258fd",
+      "sha256Gz": "f9d64d0c64dffe5f4c2c067c231d3ada3b95afee9dce02fb45a5ac77eebc18f6",
+      "gz": "us-asq-cssgb-pro_pack.json.gz"
+    },
     "04_CertAtlas_US/us-asvab-2026_pack.json": {
       "gzBytes": 93091,
       "rawBytes": 1060826,
@@ -1281,6 +1471,13 @@
       "sha256": "fdcc3ebe9e4578b7e7ed22bfe8edb5a663fbffb47eb44cfce51e99d4b9d15a0d",
       "sha256Gz": "a897356818face55e6f62231aadd7e389957e9a60705312ea9757a2314c48c49",
       "gz": "us-audiology-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-aws-cwi-pro_pack.json": {
+      "gzBytes": 1435284,
+      "rawBytes": 18113141,
+      "sha256": "7caa82b08cbc66b70c2401f6cea3df08d3901ca06cf68c4e3e3bc352a6428f38",
+      "sha256Gz": "c1d1b719a8db8249765e3cd9d866b5ec1369698e8c5bb1214f6b6c1766a7a648",
+      "gz": "us-aws-cwi-pro_pack.json.gz"
     },
     "04_CertAtlas_US/us-bcen-cbrn-pro_pack.json": {
       "gzBytes": 1034258,
@@ -1317,6 +1514,62 @@
       "sha256Gz": "d2a8c67a995d741599c4b6dcb0682d2069770a0e7dd40802162f0ba3019d6339",
       "gz": "us-bcg-cg-genealogist-pro_pack.json.gz"
     },
+    "04_CertAtlas_US/us-bcsp-cet-pro_pack.json": {
+      "gzBytes": 1666674,
+      "rawBytes": 21765489,
+      "sha256": "3a9e1bbdde1d6a8d571f906ecb5d3a2c07fc825b53d00439ecdda1225ebf9ead",
+      "sha256Gz": "fb344794ef55300f74490f8214e43924d2e4849ee0f0defbb05e3c00fd8dccf1",
+      "gz": "us-bcsp-cet-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-bcsp-chst-pro_pack.json": {
+      "gzBytes": 2026315,
+      "rawBytes": 24659027,
+      "sha256": "c20a7510b18e49bd7917aad868b0d8c505fede27c56e870f7ff0590df8cee2f8",
+      "sha256Gz": "5ba2d070188b772bc9a8eddc311537cda13cb622bc1c4147bc94a54ca0134a2c",
+      "gz": "us-bcsp-chst-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-bcsp-cit-pro_pack.json": {
+      "gzBytes": 1517905,
+      "rawBytes": 19699437,
+      "sha256": "53d6b2f62292dcabd39cbcfe871d888f4345e20f1ec6d5dd48346811826ce009",
+      "sha256Gz": "349f9de6f197637e4fed1e1fb396dfc9a20923e59d88285f6a7dcf4f063e6395",
+      "gz": "us-bcsp-cit-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-bcsp-ohst-pro_pack.json": {
+      "gzBytes": 1754883,
+      "rawBytes": 21581038,
+      "sha256": "61c4a1c6969e9e264172826ddeef5833fde0ab457431c6d85f2ef661c8329131",
+      "sha256Gz": "4421f6c7689168ebc70a1220679b974f3e6e31e77835456f498c85f9556c3060",
+      "gz": "us-bcsp-ohst-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-bcsp-sms-pro_pack.json": {
+      "gzBytes": 1949961,
+      "rawBytes": 23818239,
+      "sha256": "9e0d2a9e63e4b1155527b8cd0a4028de0f449b1a45581ab478b7e7b25a5485f7",
+      "sha256Gz": "5ef5be8cfb4e1e41ef951b4f6629ae2afcdb05fafc93eb48f7f6eadfcb273e01",
+      "gz": "us-bcsp-sms-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-bcsp-stsc-pro_pack.json": {
+      "gzBytes": 1821833,
+      "rawBytes": 20970397,
+      "sha256": "194c70627a7eaf2a19ce8352098837cd9d808788f82381973667f5248559e518",
+      "sha256Gz": "df1f66bda3376f14ebbc6db491f6e31d4ccb9217750364471141ff1c73515a46",
+      "gz": "us-bcsp-stsc-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-bcsp-stsg-pro_pack.json": {
+      "gzBytes": 1750586,
+      "rawBytes": 20850281,
+      "sha256": "3930ddfe2157b5c08174fb942cecaa070e4fdc1216553a969d77fd64e1ca69f8",
+      "sha256Gz": "61d12be5e60953f55a2034bbcc8c6ff4da3a87192d2e78af8cf8b23301b9a045",
+      "gz": "us-bcsp-stsg-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-bgc-cih-pro_pack.json": {
+      "gzBytes": 1307752,
+      "rawBytes": 15742603,
+      "sha256": "e818e3acfd9807ce75bb45d74d1ea5fb034baa5579757f7080a526863caa5f0e",
+      "sha256Gz": "d6d43b23a4572a4cc662c2fe9483edb5fa96faa6d7038db1580fbbcf42ad8231",
+      "gz": "us-bgc-cih-pro_pack.json.gz"
+    },
     "04_CertAtlas_US/us-boc-atc-athletic-trainer-pro_pack.json": {
       "gzBytes": 967897,
       "rawBytes": 13626122,
@@ -1330,6 +1583,20 @@
       "sha256": "d4d5f7a1845e77093e7e07bd938d21dc5518a1c4db524f186df7446339ba5082",
       "sha256Gz": "86e279750fd5bb38dfa37065517079f11bf077fd3c16bc0248d0e6fef4c3898e",
       "gz": "us-boc-atc-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-boma-fma-pro_pack.json": {
+      "gzBytes": 1351230,
+      "rawBytes": 16601563,
+      "sha256": "363f239327ed0eff6ebdc232f76954819f94709a39529d2b2ddc830f64940355",
+      "sha256Gz": "ea4c47e20f1d1b9368a97329385ff9938f60f2e8bd786a3ec6a03c69898c7e31",
+      "gz": "us-boma-fma-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-boma-rpa-pro_pack.json": {
+      "gzBytes": 1565070,
+      "rawBytes": 19181290,
+      "sha256": "a50c6ca91e53de6388ab0844f107a88eec2e4f24be94fb2375f51d2bc4f1e42c",
+      "sha256Gz": "ea5bfca0add85103c7c9123b9677042d97f9fe08c587ada0d92b08f623bc3546",
+      "gz": "us-boma-rpa-pro_pack.json.gz"
     },
     "04_CertAtlas_US/us-bps-bcccp-pro_pack.json": {
       "gzBytes": 1406734,
@@ -1569,6 +1836,13 @@
       "sha256Gz": "ab6f8b08ba3c08f1a5b44d0fb7ce02bb3ff1514ea4540749ecac41e6b5b06f73",
       "gz": "us-certified-valuation-analyst-nacva-cva-pro_pack.json.gz"
     },
+    "04_CertAtlas_US/us-cfp-financial-planner-2026_pack.json": {
+      "gzBytes": 409354,
+      "rawBytes": 8090918,
+      "sha256": "4243e9160580e43824c4b2fe02e099966b260ac49c34fbff3a095eda49a53212",
+      "sha256Gz": "fd09166250727bf1e052bb93bd32638b7ecbc2d05c277715243a288e12e5969f",
+      "gz": "us-cfp-financial-planner-2026_pack.json.gz"
+    },
     "04_CertAtlas_US/us-cfre-pro_pack.json": {
       "gzBytes": 1107996,
       "rawBytes": 17546137,
@@ -1660,6 +1934,13 @@
       "sha256Gz": "8b103701e4f6a9f0222e0e111194cf59a2866f8f4a0d9660d3cd197f5cb93308",
       "gz": "us-csfa-sfa-pro_pack.json.gz"
     },
+    "04_CertAtlas_US/us-csi-cdt-pro_pack.json": {
+      "gzBytes": 1329218,
+      "rawBytes": 18347863,
+      "sha256": "afc4ac58c62ddb7800aa3aa3af40e776294445240c897ab14c5ab3cecbba86a1",
+      "sha256Gz": "ce6dc86559cb186f00c93b51075abff4d32522d5c4da4342da5f523b169780c1",
+      "gz": "us-csi-cdt-pro_pack.json.gz"
+    },
     "04_CertAtlas_US/us-customs-broker-cble-2026_pack.json": {
       "gzBytes": 395320,
       "rawBytes": 7037293,
@@ -1673,6 +1954,20 @@
       "sha256": "e39839bc362ce36d0131dbb189ef204473f81da249a266a2fb1b0e7faff49b65",
       "sha256Gz": "ce0fe119741a3698c8cb44db1bf6f35846b5e76b5b066a1f325cf4ceca7dee92",
       "gz": "us-cytotech-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-dama-cdmp-pro_pack.json": {
+      "gzBytes": 1998060,
+      "rawBytes": 24838991,
+      "sha256": "ddde665c507c222f454fc580eb2b36502a61b89677d56d10ec6662661b16dbb0",
+      "sha256Gz": "84e97e0324b316ea03e00cec828837080f4448091e4829169b065d11c997e895",
+      "gz": "us-dama-cdmp-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-dbia-pro_pack.json": {
+      "gzBytes": 1420973,
+      "rawBytes": 18760820,
+      "sha256": "8259fe0fde4ab67f78ec74c150e8244afaa5c029ca55f17b313bc1530909cadc",
+      "sha256Gz": "51f67b0d0762871959c8d52ed5d03ae0aa35f114a25b12fccde04a1435d364f3",
+      "gz": "us-dbia-pro_pack.json.gz"
     },
     "04_CertAtlas_US/us-dcnp-pro_pack.json": {
       "gzBytes": 1085512,
@@ -1743,6 +2038,13 @@
       "sha256": "a17c9dc622791b37bd4f9a218c97b656c439e78e0ea530c7d673d846cc8fc61f",
       "sha256Gz": "cc8c3dd701bb5b34b7aebaa6c3f7fae80c6ae11569a0d812e54965e8a1621399",
       "gz": "us-epa608-2026_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-eppp-psychologist-licensure-2026_pack.json": {
+      "gzBytes": 445181,
+      "rawBytes": 6157764,
+      "sha256": "81550d4f5c80591bf4ddee2f2960324507da877dfcd06da5262c5099d4da2e8a",
+      "sha256Gz": "f7e6ca022bd93a77398fb4bb341fcc28d5c93d4fee129b8cdb49f7721598a9c0",
+      "gz": "us-eppp-psychologist-licensure-2026_pack.json.gz"
     },
     "04_CertAtlas_US/us-faa-aviation-atp-amt-2026_pack.json": {
       "gzBytes": 243892,
@@ -1856,6 +2158,27 @@
       "sha256Gz": "d6720131ff52f98f902d2c2cdaf5e56d60d98907979b5e96bfe63b724167a18d",
       "gz": "us-hr-shrm-pro_pack.json.gz"
     },
+    "04_CertAtlas_US/us-hrci-aphr-pro_pack.json": {
+      "gzBytes": 1282572,
+      "rawBytes": 20058415,
+      "sha256": "531e1a4386f60e8b3a3ab8f5c096d4cc342cc8e44aa6b500e4bee1115e2d51a7",
+      "sha256Gz": "6a1d1ee67c22e70829452638610159b847956b99bc6cf80e745188a11449f55c",
+      "gz": "us-hrci-aphr-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-hrci-gphr-pro_pack.json": {
+      "gzBytes": 1249115,
+      "rawBytes": 19960272,
+      "sha256": "f19ae2c246970f4a2942e10d40ada3330461f4db628f914019b5316dea39c8b4",
+      "sha256Gz": "8038a8fe8f7f3cd1cea2bbaac2e2fcd9046f44d62fce4a72cde409d7a2b6893c",
+      "gz": "us-hrci-gphr-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-hrci-sphr-pro_pack.json": {
+      "gzBytes": 1334037,
+      "rawBytes": 22462892,
+      "sha256": "58e14959252b909adf65fda4848ed4b53552f016c4c97271c38e7eb6b1d77ae4",
+      "sha256Gz": "41e83df4f8eb664f6608b11611f48a72c8e002e6f872ba14f2bc6ba9ccb66e36",
+      "gz": "us-hrci-sphr-pro_pack.json.gz"
+    },
     "04_CertAtlas_US/us-hspa-crcst-pro_pack.json": {
       "gzBytes": 1108235,
       "rawBytes": 16648724,
@@ -1898,6 +2221,41 @@
       "sha256Gz": "a54c9d7346af51e1bf8647a03f7086e39c66bb6a592df63bbf86e5cbd11fee5d",
       "gz": "us-iai-ccsi-clpe-pro_pack.json.gz"
     },
+    "04_CertAtlas_US/us-iapp-aigp-pro_pack.json": {
+      "gzBytes": 1620407,
+      "rawBytes": 30166946,
+      "sha256": "985f0883094aeed477acace76a0bed8f67ae278fafb3b47fa174b48d912d84f6",
+      "sha256Gz": "3c915235b638ea73afc866f8380ba96d272ae29a9a504c7d08d0ec1b5d2708d2",
+      "gz": "us-iapp-aigp-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-iapp-cipm-pro_pack.json": {
+      "gzBytes": 1347358,
+      "rawBytes": 20360148,
+      "sha256": "6b44df1a01f7cb34f6e48184ce99861588bc981337779f5e40d01d30c0bd74c8",
+      "sha256Gz": "499c87749eb3cbb0a6d473e845ae8d522ee1547020ea2d160d67d1ff83573310",
+      "gz": "us-iapp-cipm-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-iapp-cipp-e-pro_pack.json": {
+      "gzBytes": 1498538,
+      "rawBytes": 24821843,
+      "sha256": "352c6fbada0246eac72ae05fcd720f3e8d8f12fe7d16e86b0a0661821ffab5df",
+      "sha256Gz": "38525ecd32e661a2ce275325f4a94b11d483bb43528dd4064d4eb450c0532556",
+      "gz": "us-iapp-cipp-e-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-iapp-cipp-us-pro_pack.json": {
+      "gzBytes": 1368143,
+      "rawBytes": 22498712,
+      "sha256": "bba17d3ece3318cd830ba6e29faf5972b0e1ca700af10f7484fe1a7b3a1814e7",
+      "sha256Gz": "125ae4a2c5ee717a1866b8a7412a4f2aad5f0596d3470c682e493a08ba1b2f8c",
+      "gz": "us-iapp-cipp-us-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-iapp-cipt-pro_pack.json": {
+      "gzBytes": 1567671,
+      "rawBytes": 26883097,
+      "sha256": "f3cf1584ca1966026ba393e26734a68dcf1665de0518c379bb7c83fecb0e92c9",
+      "sha256Gz": "a60051ebaaa63e978f6aad2185d44419a2b20678f6a27abdd296bb42eee4434b",
+      "gz": "us-iapp-cipt-pro_pack.json.gz"
+    },
     "04_CertAtlas_US/us-ibsc-ccpc-pro_pack.json": {
       "gzBytes": 1175630,
       "rawBytes": 18043923,
@@ -1925,6 +2283,27 @@
       "sha256": "78e82fd573c267b76ec1e1025f5bfb6ac2e641b9035bed7d4e6987a30e036437",
       "sha256Gz": "252a6029c9c5bb28575280b6374c2f3670a9703b6638baca4808671f9c78f078",
       "gz": "us-ichcc-clcp-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-ifma-cfm-pro_pack.json": {
+      "gzBytes": 1441394,
+      "rawBytes": 19076844,
+      "sha256": "e6b706378afa2326c36ff849b4ba7695f687a5820666800e464d017913e53c82",
+      "sha256Gz": "c4630760c5d48754e5ba0c3ead3f67ebd6a3f865d3afbacef6c20658e8d112b1",
+      "gz": "us-ifma-cfm-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-ifma-fmp-pro_pack.json": {
+      "gzBytes": 1663858,
+      "rawBytes": 19639965,
+      "sha256": "03fb39ba3b0827ef8ac2e81f40b97d9d47ece3f7358927a796a5bf505f7cf46d",
+      "sha256Gz": "1d3e3a7dc578b97233cb6f53b5f4f7c8f382983600367610f779baeeec554e94",
+      "gz": "us-ifma-fmp-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-iia-crma-pro_pack.json": {
+      "gzBytes": 1398564,
+      "rawBytes": 18669901,
+      "sha256": "5346a9ff4f2ebcb6c6eccbb9bc3a3b518b9a43daaba3b8f5230c57c16f124719",
+      "sha256Gz": "08d1dbd2ecb6ab2d510fc7453cf4f5570f2559ad1a6bdd8297a403f7b83cbf84",
+      "gz": "us-iia-crma-pro_pack.json.gz"
     },
     "04_CertAtlas_US/us-ijcahpo-cot-comt-pro_pack.json": {
       "gzBytes": 1140966,
@@ -1968,12 +2347,26 @@
       "sha256Gz": "fd947cb3d9be979da38623eeb61797fb61d578e45900ea12931d00c1c845a0f0",
       "gz": "us-iscd-ccd-pro_pack.json.gz"
     },
+    "04_CertAtlas_US/us-ism-cpsm-pro_pack.json": {
+      "gzBytes": 1446593,
+      "rawBytes": 18486560,
+      "sha256": "1782ead4871f53d0ca012c47db1d61679e5a83b0a2c7c84c6ab846b242502813",
+      "sha256Gz": "6a733d45183b3ce5b51a4dce250ba29412ed0a38db24550a166c01a1e6e8ed9f",
+      "gz": "us-ism-cpsm-pro_pack.json.gz"
+    },
     "04_CertAtlas_US/us-issn-cissn-pro_pack.json": {
       "gzBytes": 1102651,
       "rawBytes": 16435362,
       "sha256": "c9e27883a4efee14c402f6b3d7796e0e15195ee8db05c2f06a8bf020cc32dbfc",
       "sha256Gz": "e965e5c6a3e4e751860aca98e07b2929a173597fcfe15f922e9523be8633f400",
       "gz": "us-issn-cissn-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-iwi-cima-cpwa-2026_pack.json": {
+      "gzBytes": 499568,
+      "rawBytes": 6822985,
+      "sha256": "6d6ef818fd7190a4ff61a7d7f53df372d8d6da80bce6618225b5b571bf5d7036",
+      "sha256Gz": "b81a75fb574d9b0a1db3743559d0fec0483e0e92c7a86fedd255a058058574f4",
+      "gz": "us-iwi-cima-cpwa-2026_pack.json.gz"
     },
     "04_CertAtlas_US/us-lactation-ibclc-pro_pack.json": {
       "gzBytes": 546816,
@@ -2016,6 +2409,13 @@
       "sha256": "c539b4f51d740646c7e81d2279d57e6d711f2113b06cf13eb001b5a8c1d40fbb",
       "sha256Gz": "6c968f025a54293f435a45683ffe86aa529f200eab959cfafa122e769e77d8e6",
       "gz": "us-nab-nha-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-nafa-cafm-pro_pack.json": {
+      "gzBytes": 1335493,
+      "rawBytes": 16117231,
+      "sha256": "12cb9c2750b8ca310b932e07a40471f06ae25cb1eb684988d74f0930d564ca8d",
+      "sha256Gz": "9ac157503d22ac5dcb4c97926cd8f43842eda72365fbd72ffc713d60f50741b4",
+      "gz": "us-nafa-cafm-pro_pack.json.gz"
     },
     "04_CertAtlas_US/us-naham-cham-pro_pack.json": {
       "gzBytes": 1094159,
@@ -2143,12 +2543,68 @@
       "sha256Gz": "57c5db1ffb48aff500fb456c35c9dce68d7df306c9d8fdac119b4d736528ead6",
       "gz": "us-ncchc-cchp-pro_pack.json.gz"
     },
+    "04_CertAtlas_US/us-nccpa-pance-pa-2026_pack.json": {
+      "gzBytes": 596493,
+      "rawBytes": 8277421,
+      "sha256": "f94f926282490caee9007fc093ec7b74c86d9d48512c1a014598cf44bad49391",
+      "sha256Gz": "abde9a1bff98d50cb13deca7163031c19d3cee0e749bf23d9eabeb96e6b81702",
+      "gz": "us-nccpa-pance-pa-2026_pack.json.gz"
+    },
     "04_CertAtlas_US/us-ncees-fe-2026_pack.json": {
       "gzBytes": 343325,
       "rawBytes": 4383545,
       "sha256": "de7137ec222ccfada73dbb1140a0b36d71f88fe962383216a9742f5b8b3f5e3a",
       "sha256Gz": "ac2fe88db21e136e109024f1cf8eb307009858401965764ef8468af441a07c35",
       "gz": "us-ncees-fe-2026_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-ncees-fe-chemical-pro_pack.json": {
+      "gzBytes": 1509222,
+      "rawBytes": 19902526,
+      "sha256": "c9c1dc3cd1e0d1678d74f5d99480bd66d2f577370ae559cebad47a2e50d3bdcd",
+      "sha256Gz": "f5fea5e5bf65d8f0022ae11f60d2849f219f82d8506568dae7b8f684d353c2ef",
+      "gz": "us-ncees-fe-chemical-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-ncees-fe-civil-pro_pack.json": {
+      "gzBytes": 1243692,
+      "rawBytes": 16906069,
+      "sha256": "590daae282cd67d4fb05da0ddf34b523ab05a570c8c46d61ee4cda09cf3857a6",
+      "sha256Gz": "03c07978ddd6e636f9857906682f632185f9f51ce1ae3b59ad09bdadf48f4acc",
+      "gz": "us-ncees-fe-civil-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-ncees-fe-electrical-pro_pack.json": {
+      "gzBytes": 1498425,
+      "rawBytes": 19528672,
+      "sha256": "fe4d101b43d98f8309073783731963abd021e63cf392526b0ade2d78e19739a7",
+      "sha256Gz": "be11d1fb99dac8710dc6d155cb3c923a4635a16a70d0f3d7a3d80ce35f7e9b78",
+      "gz": "us-ncees-fe-electrical-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-ncees-fe-environmental-pro_pack.json": {
+      "gzBytes": 1764155,
+      "rawBytes": 22629716,
+      "sha256": "f3751dec93e52c5a02e2187e93d187d20f4e3b81988cc60903aef99fad54fcd1",
+      "sha256Gz": "f0f4642441f11c21df3544054e478cb5b690272a703351ee0bf52c0c26e1ca42",
+      "gz": "us-ncees-fe-environmental-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-ncees-fe-industrial-pro_pack.json": {
+      "gzBytes": 1400015,
+      "rawBytes": 19094864,
+      "sha256": "1839ca29eadec56e9b34aec4dadec0691e9fb65f448a3f305d660bf061eb4a93",
+      "sha256Gz": "26747b6206ec5b8c060b8ac6a50ed169844d8bb214b48db8b4854e553f9b6efb",
+      "gz": "us-ncees-fe-industrial-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-ncees-fe-mechanical-pro_pack.json": {
+      "gzBytes": 1234634,
+      "rawBytes": 17408992,
+      "sha256": "a85baa8b8d9449dc44ea0e87857d6e035b89fb3609b55e054b4ae43f87d23a56",
+      "sha256Gz": "37965951b40fcf433723d379d4a33c5c1cd3b27008db7026e36e47cd8d120e60",
+      "gz": "us-ncees-fe-mechanical-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-ncees-fe-other-disciplines-pro_pack.json": {
+      "gzBytes": 1452214,
+      "rawBytes": 19612679,
+      "sha256": "627283e9bf5fa48a80b85f45d53e7a866c2dd8eb0d58afdc0b6069e0b8d4487e",
+      "sha256Gz": "e9cb81cb52000425a5b55fb262a2da1d4a0ab5635c6134a7ec2c29d16b4bfdff",
+      "gz": "us-ncees-fe-other-disciplines-pro_pack.json.gz"
     },
     "04_CertAtlas_US/us-ncees-pe-elec-mech-2026_pack.json": {
       "gzBytes": 283966,
@@ -2178,12 +2634,26 @@
       "sha256Gz": "0b05dd495d327abefef6a3645e67233192ed1f70f7216c5935ac5e7295b95650",
       "gz": "us-ncra-ods-c-pro_pack.json.gz"
     },
+    "04_CertAtlas_US/us-nebb-tab-pro_pack.json": {
+      "gzBytes": 1524277,
+      "rawBytes": 19577491,
+      "sha256": "4f8e3dfbca296ae2086d85610d348cda838fba86c8fb312e6d8471d3c738cfc3",
+      "sha256Gz": "0d6f46a0fdaeecd54c4fc811e07c7cb495f01b4b17aada0a36bf519a8905a608",
+      "gz": "us-nebb-tab-pro_pack.json.gz"
+    },
     "04_CertAtlas_US/us-neonatal-ob-pro_pack.json": {
       "gzBytes": 788097,
       "rawBytes": 9049221,
       "sha256": "ceaf10366ef48bfe71ea485a040212913ffead68eb258338fe9f84e986371fc5",
       "sha256Gz": "c140197d3e238de1d518c81a45868fbf5c4dddf4d92f1d720c4c1d85922b66d4",
       "gz": "us-neonatal-ob-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-nfpa101-cfps-life-safety-2026_pack.json": {
+      "gzBytes": 360995,
+      "rawBytes": 6904369,
+      "sha256": "76e6156fe59ae854d1a2e36639c10aad7e76ba9a5bbba3f74704146e89795e97",
+      "sha256Gz": "420dbab62fb94771154165a4fcd66a3ff03ec42cdd4eedbfe0639efec9f791db",
+      "gz": "us-nfpa101-cfps-life-safety-2026_pack.json.gz"
     },
     "04_CertAtlas_US/us-nfpa70e-cescp-2026_pack.json": {
       "gzBytes": 283228,
@@ -2198,6 +2668,20 @@
       "sha256": "3774027e05339492c76b440254c844d850b2f5bf2eb057ea597ae5fd7e26a66b",
       "sha256Gz": "0463ea6d29806f2f9af7231297db2786cd966abcf27c276bd42e88b1924bc041",
       "gz": "us-nha-ccma-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-nic-cosmetology-2027_pack.json": {
+      "gzBytes": 784388,
+      "rawBytes": 5442707,
+      "sha256": "3207f4d1953f6783ba3c913d4929a4a9482bf87d990f0146bd971d25493fd6ed",
+      "sha256Gz": "f3964a3e2cf50cec49472eecb493c2283d30eb240f8d2c8f405ddb45d7107f00",
+      "gz": "us-nic-cosmetology-2027_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-nigp-cpp-pro_pack.json": {
+      "gzBytes": 1524695,
+      "rawBytes": 18958264,
+      "sha256": "66333d0219dbf385f2eac80bdc5135be4d0201159e612e53df8bac921c87f692",
+      "sha256Gz": "71a00ecaf93d7eba5e5e8dc84be8c8ec53729efe514ceff40743a44d9bb5bad7",
+      "gz": "us-nigp-cpp-pro_pack.json.gz"
     },
     "04_CertAtlas_US/us-nln-cne-nurse-educator-pro_pack.json": {
       "gzBytes": 1155140,
@@ -2311,6 +2795,13 @@
       "sha256Gz": "fa3df0999f3a50e123020b939184d3ab3f4ee19d2ece5b3ace6b64280c23713c",
       "gz": "us-payroll-cpp-fpc-2026_pack.json.gz"
     },
+    "04_CertAtlas_US/us-pe-environmental-bcee-2026_pack.json": {
+      "gzBytes": 439165,
+      "rawBytes": 7810464,
+      "sha256": "350585a7ea12cffa9f9ae789a0051d5bf81165bf39d16f4c5141fd387efc7217",
+      "sha256Gz": "afc325877f3aa24420d7763e44bac30a4aca861cf297093c8648c91b153cf6e2",
+      "gz": "us-pe-environmental-bcee-2026_pack.json.gz"
+    },
     "04_CertAtlas_US/us-perioperative-cnor-pro_pack.json": {
       "gzBytes": 849509,
       "rawBytes": 9663488,
@@ -2331,6 +2822,48 @@
       "sha256": "448a6090df34b26fec031ec8446a0d61e3039bf093c426e0eef4abb607d33d1a",
       "sha256Gz": "7b9e550be43e6a7ab4d338e2ace9b31deb75a918a4a778422577779991834d72",
       "gz": "us-pmhnp-bc-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-pmi-acp-pro_pack.json": {
+      "gzBytes": 1259378,
+      "rawBytes": 20623959,
+      "sha256": "57f7033713e4094a3c0205d5fe71bf8dc764ecd1298b569ab469d0931bd74488",
+      "sha256Gz": "bed30bd103f297e01d203bb133db987e6e10e97351862a6091f28883ed65524b",
+      "gz": "us-pmi-acp-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-pmi-capm-pro_pack.json": {
+      "gzBytes": 1335406,
+      "rawBytes": 20908758,
+      "sha256": "0b86fa3ab4e14cd7b01c6fc66dcbf82a3f28f8c1dfcaa1c3d87062f714962dd4",
+      "sha256Gz": "b42284a2b38d6d747fc5d66dd9473f6632d28bfd4a5b4e75a60960fb2cfa6097",
+      "gz": "us-pmi-capm-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-pmi-cp-pro_pack.json": {
+      "gzBytes": 1433869,
+      "rawBytes": 17150876,
+      "sha256": "54bf00eee7b800486915dadf0fe2b25511ebf2af24b705393f43288d12ae0c9d",
+      "sha256Gz": "92bee53243ed0099f3574b5ec5dfa7447787f8b436fab05cf99b6dad095e7ceb",
+      "gz": "us-pmi-cp-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-pmi-pba-pro_pack.json": {
+      "gzBytes": 1394861,
+      "rawBytes": 23472406,
+      "sha256": "758279a43544fa78b258a07b50390f4f94696cd0a3ef4d89c8d782936d895767",
+      "sha256Gz": "889fdffa02a97ca336499aad458b352de4b2985c5d746fa4f602741c4322051f",
+      "gz": "us-pmi-pba-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-pmi-rmp-pro_pack.json": {
+      "gzBytes": 1874861,
+      "rawBytes": 26180923,
+      "sha256": "5d5ab96a6b88ed475b46b0c4e6ed9917c5928df333f9a8d64154d98907f7ddfe",
+      "sha256Gz": "2bd46b518be8cb87b0f74f2c51e7b98193416deb17c6c6e5ac9d4556e1e374ff",
+      "gz": "us-pmi-rmp-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-pmi-sp-pro_pack.json": {
+      "gzBytes": 1264768,
+      "rawBytes": 21356280,
+      "sha256": "1a9a647cc2ba0fa553a4edc29cc4bf1ba7bb806225426707ed3b6a3f51a353e8",
+      "sha256Gz": "f08b2209ee30462938b240a0c916e4d416f9426661cc41d4acdb003d47d9372b",
+      "gz": "us-pmi-sp-pro_pack.json.gz"
     },
     "04_CertAtlas_US/us-pncb-cpnpac-pro_pack.json": {
       "gzBytes": 1139034,
@@ -2429,6 +2962,13 @@
       "sha256": "27de5972e2cb939bd59ff9eb80dd9da1a03997e14141fd407d010a7ef3646fc9",
       "sha256Gz": "c07fa358c9c9912f55f40ebbaf612a635717b4a8fdf977da43d4ec9154216136",
       "gz": "us-sleep-neuro-dialysis-pro_pack.json.gz"
+    },
+    "04_CertAtlas_US/us-smrp-cmrt-pro_pack.json": {
+      "gzBytes": 1518575,
+      "rawBytes": 20186350,
+      "sha256": "2f402a4cc69e3be702676169d3021ae4adb72c2231ee52004807b8a5eafa8e30",
+      "sha256Gz": "cc596bbe8c561da4ff7d7adaff9607979c3e706fc4fdc56d9561eccd51192198",
+      "gz": "us-smrp-cmrt-pro_pack.json.gz"
     },
     "04_CertAtlas_US/us-soa-actuary-pro_pack.json": {
       "gzBytes": 889959,
@@ -3004,6 +3544,13 @@
       "sha256Gz": "32db6fdad1c1523e1a49723433643036ed0bf68f9e9861c685d0abc63876621b",
       "gz": "in-upsc-cds-2027_pack.json.gz"
     },
+    "05_ExamPass_Asia/in-upsc-nda-2027_pack.json": {
+      "gzBytes": 667974,
+      "rawBytes": 4799999,
+      "sha256": "03f9340f7fed41dc789dfa10e98e6d44370061c6bb0cafdc4df7a4e75d55a64f",
+      "sha256Gz": "1bcd8c5ec4a190681b3b99658d390a2ad8f3861c11578bd5b2667599f22c8fcb",
+      "gz": "in-upsc-nda-2027_pack.json.gz"
+    },
     "05_ExamPass_Asia/ir-konkur-tajrobi-2027_pack.json": {
       "gzBytes": 233506,
       "rawBytes": 4634950,
@@ -3108,6 +3655,13 @@
       "sha256": "023bf56c2640db6ffe3f0b3f926739497cf4dbf7a1cf9df61e55feae63ae70d7",
       "sha256Gz": "7789b3e1a36cceec10f3c3a78c561cc3ae9296870f4a2adaee69d967ff321506",
       "gz": "kenchikushi1pass_pack.json.gz"
+    },
+    "05_ExamPass_Asia/kg-ort-subject-2027_pack.json": {
+      "gzBytes": 225611,
+      "rawBytes": 4772941,
+      "sha256": "b9d39f25ce46d3100cc66aedb8f18aa88431863adfadafa610d3ceba1a87dd0a",
+      "sha256Gz": "39faacb798082562ab4d5a16c0d744bab19e49993b68a92bf1f0fd04e247cf7e",
+      "gz": "kg-ort-subject-2027_pack.json.gz"
     },
     "05_ExamPass_Asia/kojinhogopass_pack.json": {
       "gzBytes": 1155998,
@@ -3255,6 +3809,20 @@
       "sha256": "5ad46eac00623b2b366648fba62a74ac7205029c6b1019134bf5db0db2324358",
       "sha256Gz": "ab02f5c14f71be2967aa293c004c5f8fbeaba8accbdadd4adbf4429a313a1806",
       "gz": "tw-physical-therapist-2026_pack.json.gz"
+    },
+    "05_ExamPass_Asia/tw-tve-business-2027_pack.json": {
+      "gzBytes": 831620,
+      "rawBytes": 5130267,
+      "sha256": "e89b0b1d0d2686a3767f48e5ce44b05108576269420159874b16ba684a751157",
+      "sha256Gz": "1c775f69ca88a63629e168472f87bb3842e6796e40a75e46bf6578c34cb44a70",
+      "gz": "tw-tve-business-2027_pack.json.gz"
+    },
+    "05_ExamPass_Asia/tw-tve-electrical-2027_pack.json": {
+      "gzBytes": 706995,
+      "rawBytes": 4921430,
+      "sha256": "9217d7e89eefdea46669fe7f587016b2c2f7c9909298b29612275dd1f2f4aad6",
+      "sha256Gz": "c154a4da7447f32b1d8b9ec345cb86450fdbe20ac7b5d9ea8196178156ef2c88",
+      "gz": "tw-tve-electrical-2027_pack.json.gz"
     },
     "05_ExamPass_Asia/tw-veterinarian-2026_pack.json": {
       "gzBytes": 646085,

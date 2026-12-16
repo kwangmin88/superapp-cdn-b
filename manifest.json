@@ -10,18 +10,18 @@
     "onAccent": "#FFFFFF"
   },
   "generatedBy": "tools/superapp-ingest",
-  "bundleVersion": "3.24.0",
+  "bundleVersion": "3.25.0",
   "categoryCount": 4,
-  "packCount": 482,
-  "questionCount": 1444664,
-  "updatedAt": "2026-12-16T08:52:06+09:00",
-  "note": "3.24.0 3분할 배포 part2/3 — 02_공시의정석, 03_수능논술의정석, 04_CertAtlas_US, 05_ExamPass_Asia. gz 351.4MB / 한도 여유 648.6MB. 팩 URL = cdnBase + <카테고리>/ + file(packs/<파일>.json.gz).",
+  "packCount": 563,
+  "questionCount": 1707827,
+  "updatedAt": "2026-12-17T04:57:13+09:00",
+  "note": "3.25.0 3분할 배포 part2/3 — 02_공시의정석, 03_수능논술의정석, 04_CertAtlas_US, 05_ExamPass_Asia. gz 460.6MB / 한도 여유 539.4MB. 팩 URL = cdnBase + <카테고리>/ + file(packs/<파일>.json.gz).",
   "cdnProfile": "gzip",
   "sitePart": 2,
   "partOf": 3,
   "cdnBase": "https://kwangmin88.github.io/superapp-cdn-b/",
-  "splitOrigin": "manifest.json (3.24.0 3분할 배포)",
-  "gzBytes": 351354443,
+  "splitOrigin": "manifest.json (3.25.0 3분할 배포)",
+  "gzBytes": 460580396,
   "categories": [
     {
       "category": "02_공시의정석",
@@ -29,13 +29,13 @@
       "displayName": "공시의 정석",
       "manifest": "02_공시의정석/manifest-gz.json",
       "basePath": "02_공시의정석/",
-      "bundleVersion": "3.24.0",
+      "bundleVersion": "3.25.0",
       "packCount": 38,
       "questionCount": 74791,
       "subjectCount": 257,
-      "updatedAt": "2026-12-16T05:21:56+09:00",
+      "updatedAt": "2026-12-17T04:52:10+09:00",
       "cdnBase": "https://kwangmin88.github.io/superapp-cdn-b/",
-      "gzBytes": 7960811
+      "gzBytes": 12220152
     },
     {
       "category": "03_수능논술의정석",
@@ -43,13 +43,13 @@
       "displayName": "수능논술의 정석",
       "manifest": "03_수능논술의정석/manifest-gz.json",
       "basePath": "03_수능논술의정석/",
-      "bundleVersion": "3.24.0",
+      "bundleVersion": "3.25.0",
       "packCount": 34,
       "questionCount": 70069,
       "subjectCount": 201,
-      "updatedAt": "2026-12-16T05:21:56+09:00",
+      "updatedAt": "2026-12-17T04:52:10+09:00",
       "cdnBase": "https://kwangmin88.github.io/superapp-cdn-b/",
-      "gzBytes": 9579027
+      "gzBytes": 13770723
     },
     {
       "category": "04_CertAtlas_US",
@@ -57,13 +57,13 @@
       "displayName": "CertAtlas US",
       "manifest": "04_CertAtlas_US/manifest-gz.json",
       "basePath": "04_CertAtlas_US/",
-      "bundleVersion": "3.24.0",
-      "packCount": 318,
-      "questionCount": 998986,
-      "subjectCount": 3735,
-      "updatedAt": "2026-12-16T05:21:56+09:00",
+      "bundleVersion": "3.25.0",
+      "packCount": 395,
+      "questionCount": 1248949,
+      "subjectCount": 4712,
+      "updatedAt": "2026-12-17T04:52:10+09:00",
       "cdnBase": "https://kwangmin88.github.io/superapp-cdn-b/",
-      "gzBytes": 286515954
+      "gzBytes": 384858670
     },
     {
       "category": "05_ExamPass_Asia",
@@ -71,13 +71,13 @@
       "displayName": "ExamPass Asia",
       "manifest": "05_ExamPass_Asia/manifest-gz.json",
       "basePath": "05_ExamPass_Asia/",
-      "bundleVersion": "3.24.0",
-      "packCount": 92,
-      "questionCount": 300818,
-      "subjectCount": 716,
-      "updatedAt": "2026-12-16T05:21:56+09:00",
+      "bundleVersion": "3.25.0",
+      "packCount": 96,
+      "questionCount": 314018,
+      "subjectCount": 735,
+      "updatedAt": "2026-12-17T04:52:10+09:00",
       "cdnBase": "https://kwangmin88.github.io/superapp-cdn-b/",
-      "gzBytes": 47298651
+      "gzBytes": 49730851
     }
   ]
 }
