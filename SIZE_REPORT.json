@@ -1,50 +1,40 @@
 {
-  "generatedAt": "2026-12-17T04:57:05+09:00",
-  "bundleVersion": "3.25.0",
+  "generatedAt": "2026-12-23T09:41:01+09:00",
+  "bundleVersion": "3.30.1",
   "part": 2,
-  "partOf": 3,
+  "partOf": 5,
   "site": "https://kwangmin88.github.io/superapp-cdn-b/",
   "manifest": "manifest_part2.json",
   "categories": [
-    "02_공시의정석",
-    "03_수능논술의정석",
-    "04_CertAtlas_US",
-    "05_ExamPass_Asia"
+    "01_자격의정석",
+    "04_CertAtlas_US"
   ],
-  "packCount": 563,
-  "questionCount": 1707827,
-  "subjectCount": 5905,
-  "jsonTotalMB": 6270.5,
-  "gzipTotalBytes": 460580396,
-  "gzipTotalMB": 460.6,
-  "deployTotalBytes": 460580396,
-  "deployTotalMB": 460.6,
+  "packCount": 755,
+  "questionCount": 3034789,
+  "subjectCount": 20680,
+  "jsonTotalMB": 12534.2,
+  "gzipTotalBytes": 799622494,
+  "gzipTotalMB": 799.6,
+  "deployTotalBytes": 799622494,
+  "deployTotalMB": 799.6,
   "githubPagesLimitBytes": 1000000000,
-  "headroomBytes": 539419604,
-  "headroomMB": 539.4,
-  "usagePercent": 46.1,
+  "headroomBytes": 200377506,
+  "headroomMB": 200.4,
+  "usagePercent": 80.0,
   "fitsGzip": true,
   "fits": true,
   "perCategory": {
-    "02_공시의정석": {
-      "packs": 38,
-      "jsonMB": 177.3,
-      "gzipMB": 12.2
-    },
-    "03_수능논술의정석": {
-      "packs": 34,
-      "jsonMB": 173.2,
-      "gzipMB": 13.8
+    "01_자격의정석": {
+      "packs": 555,
+      "questionCount": 2366682,
+      "gzipBytes": 524737936,
+      "gzipMB": 524.7
     },
     "04_CertAtlas_US": {
-      "packs": 395,
-      "jsonMB": 5419.0,
-      "gzipMB": 384.9
-    },
-    "05_ExamPass_Asia": {
-      "packs": 96,
-      "jsonMB": 501.0,
-      "gzipMB": 49.7
+      "packs": 200,
+      "questionCount": 668107,
+      "gzipBytes": 274884558,
+      "gzipMB": 274.9
     }
   }
 }
