@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T04:37:19+09:00",
-  "bundleVersion": "3.31.1",
+  "generatedAt": "2026-12-24T14:22:04+09:00",
+  "bundleVersion": "3.32.1",
   "part": 2,
   "partOf": 5,
   "site": "https://kwangmin88.github.io/superapp-cdn-b/",
@@ -9,32 +9,32 @@
     "01_자격의정석",
     "04_CertAtlas_US"
   ],
-  "packCount": 811,
-  "questionCount": 3264591,
-  "subjectCount": 21884,
-  "jsonTotalMB": 13976.2,
-  "gzipTotalBytes": 880643615,
-  "gzipTotalMB": 880.6,
-  "deployTotalBytes": 880643615,
-  "deployTotalMB": 880.6,
+  "packCount": 833,
+  "questionCount": 3397485,
+  "subjectCount": 22441,
+  "jsonTotalMB": 14799.1,
+  "gzipTotalBytes": 915178330,
+  "gzipTotalMB": 915.2,
+  "deployTotalBytes": 915178330,
+  "deployTotalMB": 915.2,
   "githubPagesLimitBytes": 1000000000,
-  "headroomBytes": 119356385,
-  "headroomMB": 119.4,
-  "usagePercent": 88.1,
+  "headroomBytes": 84821670,
+  "headroomMB": 84.8,
+  "usagePercent": 91.5,
   "fitsGzip": true,
   "fits": true,
   "perCategory": {
     "01_자격의정석": {
-      "packs": 585,
-      "questionCount": 2501745,
-      "gzipBytes": 561349717,
-      "gzipMB": 561.3
+      "packs": 628,
+      "questionCount": 2702745,
+      "gzipBytes": 619466400,
+      "gzipMB": 619.5
     },
     "04_CertAtlas_US": {
-      "packs": 226,
-      "questionCount": 762846,
-      "gzipBytes": 319293898,
-      "gzipMB": 319.3
+      "packs": 205,
+      "questionCount": 694740,
+      "gzipBytes": 295711930,
+      "gzipMB": 295.7
     }
   }
 }
